@@ -1,5 +1,5 @@
 {
-  "Version": "2.2.11",
-  "DownloadUrl": "https://github.com/HiSchuminator/JohnnyAI/releases/download/2.2.11/JohnnyAI-2.2.11-build.20261125-portable.zip",
-  "ReleaseNotes": "Fragen zum Meeting: Neues Häkchen „Nur lokal“ je Meeting sperrt Cloud-Anbieter (für 1:1-Meeting-Typen automatisch, Liste in den Einstellungen änderbar). Neuer Eintrag „Auto“ wählt den Anbieter nach Offline-Modus, „nur lokal“ und Länge des Meetings. Antwortet ein Cloud-Anbieter nicht (Limit, zu groß, Serverfehler), fragt JohnnyAI, ob mit einem anderen Anbieter oder lokal weitergemacht werden soll. Der Standard bleibt „Lokal“."
+  "Version": "2.2.12",
+  "DownloadUrl": "https://github.com/HiSchuminator/JohnnyAI/releases/download/2.2.12/JohnnyAI-2.2.12-build.20261202-portable.zip",
+  "ReleaseNotes": "Meetings über alle Meetings befragen (nur lokal) mit Sprungmarken und gelber Markierung der Fundstellen. Sprecher während der Aufnahme markieren; die Markierungen helfen bei der Namenszuordnung. Konfiguration verschlüsselt exportieren und auf einem anderen Rechner importieren (Einstellungen → Export & Sichern). Fragen zum Meeting mit lokalem Modell, Groq, Claude oder eigenem Anbieter. Leistungscheck mit Modell-Empfehlung und Installation fehlender Modelle. Einstellungen, Meeting-Typen und Prompts gehen beim Beenden nicht mehr verloren (sicheres Speichern, Sicherungsdateien). Monatsfilter gilt jetzt auch bei der Suche."
 }
