@@ -1,5 +1,5 @@
 {
-  "Version": "2.2.12",
-  "DownloadUrl": "https://github.com/HiSchuminator/JohnnyAI/releases/download/2.2.12/JohnnyAI-2.2.12-build.20261202-portable.zip",
-  "ReleaseNotes": "Meetings über alle Meetings befragen (nur lokal) mit Sprungmarken und gelber Markierung der Fundstellen. Sprecher während der Aufnahme markieren; die Markierungen helfen bei der Namenszuordnung. Konfiguration verschlüsselt exportieren und auf einem anderen Rechner importieren (Einstellungen → Export & Sichern). Fragen zum Meeting mit lokalem Modell, Groq, Claude oder eigenem Anbieter. Leistungscheck mit Modell-Empfehlung und Installation fehlender Modelle. Einstellungen, Meeting-Typen und Prompts gehen beim Beenden nicht mehr verloren (sicheres Speichern, Sicherungsdateien). Monatsfilter gilt jetzt auch bei der Suche."
+  "Version": "2.2.13",
+  "DownloadUrl": "https://github.com/HiSchuminator/JohnnyAI/releases/download/2.2.13/JohnnyAI-2.2.13-build.20261203-portable.zip",
+  "ReleaseNotes": "Neue Android-App „JohnnyAI Mobile“ (eigene APK-Datei): Gespräche mit dem Handy aufnehmen und über OneDrive an JohnnyAI am PC schicken, Meetings mit Zusammenfassung, Aufgaben und Transkript am Handy nachlesen und durchsuchen, eingebaute Hilfe. JohnnyAI übernimmt Handy-Aufnahmen aus dem Ordner „Eingang“ neben „Meetings“ und verarbeitet sie wie einen Import. Voraussetzungen und Einrichtung stehen in der Hilfe (Kapitel „Android-App“) und in der App. Die App ist noch nicht auf vielen Geräten erprobt; die Aufnahme läuft nur bei geöffneter App und eingeschaltetem Bildschirm."
 }
