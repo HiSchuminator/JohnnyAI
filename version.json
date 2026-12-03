@@ -1,5 +1,5 @@
 {
-  "Version": "2.2.16",
-  "DownloadUrl": "https://github.com/HiSchuminator/JohnnyAI/releases/download/2.2.16/JohnnyAI-2.2.16-build.20261203-portable.zip",
-  "ReleaseNotes": "Android-App „JohnnyAI Mobile“ stark erweitert (APK-Datei im Release): neue, moderne Oberfläche mit hellem und dunklem Design; Aufnahme läuft bei gesperrtem Bildschirm und in anderen Apps weiter (Benachrichtigung mit „Stopp“); unterbrochene Aufnahmen gehen nicht verloren; Fortschritt gesendeter Aufnahmen am Handy; Suche im Inhalt aller Meetings; Aufgabenliste über alle Meetings; Teilen und Kopieren von Zusammenfassung und Aufgaben; Titel und Teilnehmer vor der Aufnahme eintragen (JohnnyAI nutzt die Namen wie Eingeladene eines Kalendertermins für die Sprecherzuordnung); optional Systemton mitnehmen (Android 10+, Anrufe sperrt Android). Die App ist noch nicht auf vielen Geräten erprobt. Voraussetzungen und Bedienung stehen in der Hilfe (Kapitel „Android-App“) und in der App."
+  "Version": "2.2.18",
+  "DownloadUrl": "https://github.com/HiSchuminator/JohnnyAI/releases/download/2.2.18/JohnnyAI-2.2.18-build.20261203-portable.zip",
+  "ReleaseNotes": "Android-App „JohnnyAI Mobile“ (APK im Release): Widget und Schnelleinstellungs-Kachel starten und beenden die Aufnahme direkt, ohne die App zu öffnen (Widget zeigt „Aufnahme läuft“ mit Zeit); „Einrichtung prüfen“ in den Einstellungen und Abfrage der Akku-Optimierung; Aufnahme fortsetzen; Benachrichtigungen „Meeting fertig“ und „Antwort bereit“; Frage an alle Meetings und Löschanfrage für Meetings vom Handy aus (nur mit JohnnyAI ab 2.2.18 am PC); Hilfe je Reiter mit „?“. Die App ist noch nicht auf vielen Geräten erprobt."
 }
