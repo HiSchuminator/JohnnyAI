@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JohnnyAI Hilfe &amp; Einrichtung v2.2.13</title>
+<title>JohnnyAI Hilfe &amp; Einrichtung v2.2.16</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:14px;line-height:1.6;color:#1a1a1a;background:#fff;max-width:860px;margin:0 auto;padding:24px 20px 60px}
@@ -34,7 +34,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 </style>
 </head>
 <body>
-<h1>JohnnyAI Hilfe &amp; Einrichtung <span style="font-size:13px;font-weight:400;color:#888">v2.2.13</span></h1>
+<h1>JohnnyAI Hilfe &amp; Einrichtung <span style="font-size:13px;font-weight:400;color:#888">v2.2.16</span></h1>
 <div class="subtitle">Bedienungshinweise und Schritt-f&#252;r-Schritt-Einrichtung</div>
 
 <div class="tabs">
@@ -219,14 +219,19 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 
 <h2>Android-App &#8222;JohnnyAI Mobile&#8220; (aufnehmen &amp; nachlesen)</h2>
 <p style="padding:4px 12px 8px;font-size:13px;color:#444;line-height:1.6">Die Begleiter-App nimmt Gespr&#228;che mit dem Handy-Mikrofon auf und schickt sie &#252;ber OneDrive an JohnnyAI am PC. Au&#223;erdem zeigt sie Zusammenfassungen, Aufgaben, Entscheidungen und Transkripte deiner Meetings zum Nachlesen und Durchsuchen. Das Handy transkribiert und fasst nicht selbst zusammen. Die App hat eine eigene Hilfe (Reiter &#8222;Hilfe&#8220;).</p>
-<div class="row"><span class="label">Voraussetzungen am Handy</span><span class="value">Android 8.0 oder neuer &#183; OneDrive-App installiert und mit demselben Konto wie am PC angemeldet &#183; Erlaubnis f&#252;r das Mikrofon &#183; die APK-Datei <code>JohnnyAI-Mobile-2.2.13.apk</code> (aus dem GitHub-Release) einmal von Hand installieren (Android fragt nach &#8222;Aus dieser Quelle installieren&#8220;)</span></div>
-<div class="row"><span class="label">Voraussetzungen am PC</span><span class="value">JohnnyAI ab Version 2.2.13 &#183; der Ordner &#8222;Johnny AI&#8220; liegt in OneDrive und wird synchronisiert (Standard) &#183; JohnnyAI l&#228;uft (auch im Infobereich) oder wird sp&#228;ter gestartet</span></div>
+<div class="row"><span class="label">Voraussetzungen am Handy</span><span class="value">Android 8.0 oder neuer &#183; OneDrive-App installiert und mit demselben Konto wie am PC angemeldet &#183; Erlaubnis f&#252;r das Mikrofon &#183; die APK-Datei <code>JohnnyAI-Mobile-2.2.16.apk</code> (aus dem GitHub-Release) einmal von Hand installieren (Android fragt nach &#8222;Aus dieser Quelle installieren&#8220;)</span></div>
+<div class="row"><span class="label">Voraussetzungen am PC</span><span class="value">JohnnyAI ab Version 2.2.13 (Teilnehmernamen aus der App ab 2.2.16) &#183; der Ordner &#8222;Johnny AI&#8220; liegt in OneDrive und wird synchronisiert (Standard) &#183; JohnnyAI l&#228;uft (auch im Infobereich) oder wird sp&#228;ter gestartet</span></div>
 <div class="row"><span class="label">Einrichtung (einmalig)</span><span class="value">In der App Reiter &#8222;Einstellungen&#8220; &#8594; &#8222;Ordner w&#228;hlen&#8220; &#8594; in der Dateiauswahl OneDrive &#8594; Ordner &#8222;Johnny AI&#8220; &#8594; &#8222;Diesen Ordner verwenden&#8220;. Eine Microsoft-Anmeldung in der App oder eine App-Registrierung ist nicht n&#246;tig</span></div>
 <div class="row"><span class="label">Aufnehmen &amp; senden</span><span class="value">Reiter &#8222;Aufnehmen&#8220; &#8594; Aufnahme starten &#8594; Beenden &#8594; Titel (optional) &#8594; An PC senden. Klappt das Senden nicht, bleibt die Aufnahme unter &#8222;Noch nicht gesendet&#8220; auf dem Handy</span></div>
 <div class="row"><span class="label">Was am PC passiert</span><span class="value">Die App legt Audio und eine kleine Steuerdatei in den Ordner &#8222;Eingang&#8220; (neben &#8222;Meetings&#8220;). JohnnyAI pr&#252;ft ihn alle 30 Sekunden; ist die Aufnahme vollst&#228;ndig synchronisiert, entsteht ein Meeting (wie bei einem Import) und die Dateien in &#8222;Eingang&#8220; werden gel&#246;scht</span></div>
-<div class="row"><span class="label">Nachlesen</span><span class="value">Reiter &#8222;Meetings&#8220;: Liste mit Titelsuche, Meeting &#246;ffnen &#8594; Zusammenfassung, Aufgaben, Transkript (mit Suche). Nur lesend</span></div>
-<div class="row"><span class="label">Grenzen</span><span class="value">Die Aufnahme l&#228;uft nur bei ge&#246;ffneter App und eingeschaltetem Bildschirm &#183; nur das Mikrofon wird aufgenommen &#183; mit &#8222;Transkripte und Zusammenfassungen verschl&#252;sseln&#8220; gespeicherte Meetings lassen sich nur am PC lesen &#183; OneDrive l&#228;dt Dateien bei Bedarf, das erste &#214;ffnen braucht Netz</span></div>
-<div class="tip">&#128161; Taucht eine Aufnahme am PC nicht auf: JohnnyAI mindestens Version 2.2.13? OneDrive am PC online? Im Ordner &#8222;Johnny AI\Eingang&#8220; m&#252;ssen zwei Dateien mit gleichem Namen liegen (.m4a und .json).</div>
+<div class="row"><span class="label">Aufnahme l&#228;uft weiter &amp; Sicherung</span><span class="value">Die Aufnahme l&#228;uft auch bei gesperrtem Bildschirm oder in einer anderen App weiter (Benachrichtigung &#8222;JohnnyAI nimmt auf&#8220; mit &#8222;Stopp&#8220;). Wird sie unterbrochen, steht der aufgenommene Teil beim n&#228;chsten &#214;ffnen unter &#8222;Noch nicht gesendet&#8220;, mit dem Vermerk &#8222;unterbrochen&#8220;</span></div>
+<div class="row"><span class="label">Fortschritt am Handy</span><span class="value">Unter &#8222;Gesendet&#8220; zeigt die App je Aufnahme, ob sie auf den PC wartet, gerade konvertiert, transkribiert oder zusammengefasst wird, auf die Sprecherzuordnung wartet oder fertig ist (Antippen &#246;ffnet das Meeting). Die Anzeige liest den Stand aus OneDrive</span></div>
+<div class="row"><span class="label">Nachlesen &amp; suchen</span><span class="value">Reiter &#8222;Meetings&#8220;: Liste mit Titelsuche. &#8222;Inhalte laden&#8220; liest die Meetings einmal aus OneDrive und speichert die Texte auf dem Handy; danach findet die Suche auch Wörter in Zusammenfassung, Aufgaben und Transkript (Fundstelle in Orange). Meeting öffnen &#8594; Zusammenfassung, Aufgaben, Transkript (mit Suche). Nur lesend</span></div>
+<div class="row"><span class="label">Aufgabenliste &amp; Teilen</span><span class="value">Reiter &#8222;Aufgaben&#8220;: die Aufgaben aller Meetings in einer Liste zum Abhaken (nur auf dem Handy), mit Kopieren und Teilen. Im Meeting senden &#8222;Teilen&#8220; und &#8222;Kopieren&#8220; die Zusammenfassung oder die Aufgaben an eine andere App. &#8222;Such-Index l&#246;schen&#8220; in den Einstellungen erzwingt ein neues Einlesen</span></div>
+<div class="row"><span class="label">Titel &amp; Teilnehmer vorab</span><span class="value">Vor dem Start lassen sich Titel und Teilnehmernamen eintragen. JohnnyAI nutzt die Namen wie Eingeladene eines Kalendertermins f&#252;r die Sprecherzuordnung</span></div>
+<div class="row"><span class="label">Systemton</span><span class="value">Schalter &#8222;Systemton mitnehmen&#8220; (Android 10 oder neuer): nimmt zus&#228;tzlich den Ton auf, den das Handy abspielt. Android fragt einmal nach einer &#8222;Bildschirmaufnahme&#8220;, genutzt wird nur der Ton. Telefon- und die meisten Teams-, WhatsApp- und Zoom-Anrufe sowie Apps mit Aufnahmeverbot sperrt Android; dort wird nur das Mikrofon aufgenommen (Lautsprecher einschalten)</span></div>
+<div class="row"><span class="label">Grenzen</span><span class="value">Anrufe oder andere Programme mit Mikrofon k&#246;nnen die Aufnahme unterbrechen (der aufgenommene Teil bleibt erhalten) &#183; ohne den Schalter &#8222;Systemton&#8220; wird nur das Mikrofon aufgenommen &#183; mit &#8222;Transkripte und Zusammenfassungen verschl&#252;sseln&#8220; gespeicherte Meetings lassen sich nur am PC lesen &#183; OneDrive l&#228;dt Dateien bei Bedarf, das erste &#214;ffnen braucht Netz</span></div>
+<div class="tip">&#128161; Taucht eine Aufnahme am PC nicht auf: JohnnyAI mindestens Version 2.2.13? OneDrive am PC online? Im Ordner &#8222;Johnny AI\Eingang&#8220; m&#252;ssen zwei Dateien mit gleichem Namen liegen (.aac und .json).</div>
 
 <h2>Verarbeitungs-Status (Sidebar)</h2>
 <div class="row"><span class="label">Aufnahme l&#228;uft</span><span class="value">Aufnahme aktiv</span></div>
@@ -1079,7 +1084,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
   <tr>
     <td><strong>Installer (.exe)</strong> <span class="badge">Empfohlen</span></td>
     <td>Neuer Rechner, kein vorheriges JohnnyAI</td>
-    <td><code>JohnnyAI-Setup-v2.2.13.exe</code> starten, dem Assistenten folgen. .NET&#8202;8 Desktop Runtime wird automatisch gepr&#252;ft.</td>
+    <td><code>JohnnyAI-Setup-v2.2.16.exe</code> starten, dem Assistenten folgen. .NET&#8202;8 Desktop Runtime wird automatisch gepr&#252;ft.</td>
   </tr>
   <tr>
     <td><strong>Portabel (ZIP)</strong></td>
@@ -1167,10 +1172,14 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <!-- NEUERUNGEN -->
 <div id="tab-neuerungen" class="tab-content">
 
-<h2>v2.2.13 — Build 20261203</h2>
+<h2>v2.2.16 — Build 20261203</h2>
 <table>
   <tr><th style="width:220px">Bereich</th><th>Was ist neu</th></tr>
-  <tr><td><strong>Android-App „JohnnyAI Mobile“: aufnehmen und Meetings nachlesen</strong></td><td>Eine Begleiter-App für Android-Handys (Datei <code>JohnnyAI-Mobile-2.2.13.apk</code> im Release auf GitHub). Sie nimmt Gespräche mit dem Handy-Mikrofon auf und schickt sie über OneDrive an JohnnyAI am PC; sie zeigt außerdem Zusammenfassungen, Aufgaben, Entscheidungen und Transkripte deiner Meetings zum Nachlesen und Durchsuchen. Das Handy transkribiert und fasst nicht selbst zusammen, das macht JohnnyAI am PC. Eine eingebaute Hilfe in der App (Reiter „Hilfe“) erklärt Einrichtung und Bedienung. **Voraussetzungen am Handy:** Android 8.0 oder neuer; die OneDrive-App ist installiert und mit demselben Konto angemeldet wie am PC; Erlaubnis für das Mikrofon; die APK muss einmal von Hand installiert werden (Android fragt nach der Erlaubnis „Aus dieser Quelle installieren“). **Voraussetzungen am PC:** JohnnyAI ab Version 2.2.13; der Ordner „Johnny AI“ liegt in OneDrive und wird synchronisiert (Standard); JohnnyAI läuft (auch im Infobereich) oder wird später gestartet. **Einrichtung:** In der App Reiter „Einstellungen“ → „Ordner wählen“ → in der Dateiauswahl OneDrive → Ordner „Johnny AI“ → „Diesen Ordner verwenden“. Eine Microsoft-Anmeldung in der App oder eine App-Registrierung ist nicht nötig. **So läuft eine Aufnahme:** In der App „Aufnahme starten“, am Ende „Beenden“, Titel eingeben, „An PC senden“. Die App legt Audio und eine kleine Steuerdatei in den Ordner „Eingang“ (neben „Meetings“); sobald OneDrive sie am PC synchronisiert hat, legt JohnnyAI dort ein neues Meeting an (alle 30 Sekunden geprüft), verarbeitet es wie jeden Import und löscht die Dateien aus „Eingang“. **Grenzen:** Die Aufnahme läuft nur bei geöffneter App und eingeschaltetem Bildschirm; es wird nur das Mikrofon aufgenommen; Meetings sind am Handy nur lesbar; mit „Transkripte und Zusammenfassungen verschlüsseln“ gespeicherte Meetings lassen sich nur am PC lesen.</td></tr>
+  <tr><td><strong>Android-App: neue, moderne Oberfläche</strong></td><td>Die App „JohnnyAI Mobile“ (Datei <code>JohnnyAI-Mobile-2.2.16.apk</code> im Release auf GitHub) hat ein neues Aussehen: Karten, Markenfarbe, helle und dunkle Darstellung passend zum Handy, eigene Symbole in der unteren Leiste und ein großer runder Aufnahmeknopf.</td></tr>
+  <tr><td><strong>Android-App: Suche im Inhalt, Aufgabenliste, Teilen</strong></td><td>Mit „Inhalte laden“ merkt sich die App die Meeting-Texte auf dem Handy. Die Suche findet dann auch Wörter in Zusammenfassung, Aufgaben und Transkript. Der neue Reiter „Aufgaben“ sammelt die Aufgaben aller Meetings zum Abhaken (Haken gelten nur auf dem Handy). Im Meeting senden „Teilen“ und „Kopieren“ die Zusammenfassung oder die Aufgaben an Mail, Teams oder Notizen.</td></tr>
+  <tr><td><strong>Android-App: Titel und Teilnehmer vor der Aufnahme</strong></td><td>Vor dem Start lassen sich Titel und Teilnehmernamen eintragen. JohnnyAI am PC übernimmt die Namen wie Eingeladene eines Kalendertermins, damit die Zuordnung der Sprecher besser trifft. (Nötig: JohnnyAI ab 2.2.16 am PC.)</td></tr>
+  <tr><td><strong>Android-App: Systemton mitnehmen (optional)</strong></td><td>Ein Schalter nimmt zusätzlich den Ton auf, den das Handy abspielt (Android 10 oder neuer; Android fragt einmal nach einer „Bildschirmaufnahme“, es wird nur der Ton genutzt). Telefon- und die meisten Anrufe über Teams, WhatsApp oder Zoom sperrt Android; dort wird nur das Mikrofon aufgenommen.</td></tr>
+  <tr><td><strong>Android-App: Aufnahme läuft weiter, Sicherung, Fortschritt</strong></td><td>Die Aufnahme läuft bei gesperrtem Bildschirm und in anderen Apps weiter (Benachrichtigung mit „Stopp“). Unterbrochene Aufnahmen gehen nicht verloren. Unter „Gesendet“ zeigt die App, wie weit eine Aufnahme am PC ist.</td></tr>
 </table>
 
 <details style="margin:16px 0 8px;border:1px solid #e0e0e0;border-radius:6px;overflow:hidden">
@@ -1332,7 +1341,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 
 </div>
 
-<div class="footer">JohnnyAI v2.2.13 &middot; Diese Datei wird beim Start automatisch aktualisiert.</div>
+<div class="footer">JohnnyAI v2.2.16 &middot; Diese Datei wird beim Start automatisch aktualisiert.</div>
 
 <script>
 function switchTab(id,el) {
