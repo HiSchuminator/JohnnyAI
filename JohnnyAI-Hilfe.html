@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JohnnyAI Hilfe &amp; Einrichtung v2.2.18</title>
+<title>JohnnyAI Hilfe &amp; Einrichtung v3.0.0</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:14px;line-height:1.6;color:#1a1a1a;background:#fff;max-width:860px;margin:0 auto;padding:24px 20px 60px}
@@ -34,7 +34,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 </style>
 </head>
 <body>
-<h1>JohnnyAI Hilfe &amp; Einrichtung <span style="font-size:13px;font-weight:400;color:#888">v2.2.18</span></h1>
+<h1>JohnnyAI Hilfe &amp; Einrichtung <span style="font-size:13px;font-weight:400;color:#888">v3.0.0</span></h1>
 <div class="subtitle">Bedienungshinweise und Schritt-f&#252;r-Schritt-Einrichtung</div>
 
 <div class="tabs">
@@ -57,7 +57,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <h2>Kopfleiste (oberhalb der Meeting-Liste)</h2>
 <div class="row"><span class="label">&#9826; Obsidian &#246;ffnen</span><span class="value">&#214;ffnet den konfigurierten Obsidian-Vault, ohne einen Export auszul&#246;sen</span></div>
 <div class="row"><span class="label">&#128193; Meeting importieren</span><span class="value">&#214;ffnet einen Dateidialog f&#252;r Audio/Video (<code>mp4, wav, flac, m4a, mp3</code>) oder Transkripte (<code>vtt, docx, txt, msg</code>) &#8212; Mehrfachauswahl m&#246;glich. W&#228;hrend einer laufenden Aufnahme ausgeblendet.</span></div>
-<div class="row"><span class="label">&#128202; Meeting-Statistiken</span><span class="value">&#214;ffnet eine &#220;bersicht: Gesamtanzahl Meetings, Gesamtdauer, Durchschnittsdauer, h&#228;ufigste Sprecher und Meetings je Monat</span></div>
+<div class="row"><span class="label">&#128202; Auswertung &#8250; Statistik</span><span class="value">Linke Leiste &#8222;Auswertung&#8220;, Reiter &#8222;Statistik&#8220;, zeigt &#252;ber alle Meetings: Gesamtanzahl Meetings, Gesamtdauer, Durchschnittsdauer, h&#228;ufigste Sprecher und Meetings je Monat</span></div>
 <div class="row"><span class="label">&#128197; Wochen-/Monatsbericht</span><span class="value">&#214;ffnet den Berichts-Dialog &#8212; siehe Abschnitt &#8222;Obsidian-Integration&#8220; weiter unten</span></div>
 <div class="row"><span class="label">? Hilfe</span><span class="value">&#214;ffnet dieses Hilfefenster direkt in der App (Alternative zum Tray-Men&#252;-Eintrag, der die HTML-Version im Browser &#246;ffnet)</span></div>
 
@@ -88,7 +88,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <div class="tip">&#128161; Das Overlay verschwindet automatisch, wenn weder eine Aufnahme l&#228;uft noch Jobs in der Pipeline sind. Manuell wiederherstellbar &#252;ber Tray-Men&#252; &#8594; <strong>Overlay einblenden</strong> (aktiv, sobald Aufnahme oder Verarbeitung l&#228;uft).</div>
 
 <h2>Meeting-Liste &#8212; Symbole &amp; Favoriten</h2>
-<div class="row"><span class="label">&#9733; Favorit</span><span class="value">Stern-Symbol links im Meeting-Eintrag &#8212; markiert ein Meeting als Favorit (gelb hervorgehoben). Filter-Leiste oben: <strong>Alle</strong> / <strong>&#9733; Favoriten</strong> blendet auf Favoriten ein.</span></div>
+<div class="row"><span class="label">&#9733; Favorit</span><span class="value">Stern-Symbol links im Meeting-Eintrag &#8212; markiert ein Meeting als Favorit (hellgelb hinterlegt).</span></div>
 <div class="row"><span class="label">&#128308; / &#9203; / &#128101; / &#9888;&#65039;</span><span class="value">Status-Icon: &#128308; Aufnahme l&#228;uft, &#9203; wird konvertiert/transkribiert/&#252;bersetzt/diarisiert/zusammengefasst, &#128101; Sprecher m&#252;ssen zugeordnet werden, &#9888;&#65039; Verarbeitung fehlgeschlagen</span></div>
 <div class="row"><span class="label">&#127908; / &#127925; / &#127916; / &#128196; / &#128193;</span><span class="value">Ohne aktiven Job zeigt das Icon stattdessen die Quelle: &#127908; Live-Aufnahme, &#127925; importierte Audiodatei, &#127916; importiertes Video, &#128196; importiertes Transkript, &#128193; sonstige Quelle</span></div>
 <div class="row"><span class="label">&#9654; Wiedergabe-Symbol</span><span class="value">Erscheint neben Datum/Dauer, solange die Audiodatei dieses Meetings gerade abgespielt wird</span></div>
@@ -280,7 +280,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 
 <div class="row"><span class="label">&#128228; Meeting exportieren</span><span class="value">Schreibt Zusammenfassung, Aktionspunkte und Transkript als Markdown in den Vault &#8212; direkt im Ordner <code>Meetings/</code> sichtbar</span></div>
 <div class="row"><span class="label">todos-all.md</span><span class="value">JohnnyAI generiert automatisch eine Checkbox-Liste aller Aktionspunkte aus allen Meetings &#8212; nach Person gruppiert. Abhaken in Obsidian wird beim n&#228;chsten Start &#252;bernommen.</span></div>
-<div class="row"><span class="label">&#128197; Wochen-/Monatsbericht</span><span class="value">Button oben in der Werkzeugleiste &#246;ffnet ein Fenster, das alle Meetings der gew&#228;hlten Woche oder des gew&#228;hlten Monats per KI zu einem Bericht nach Themen konsolidiert (nicht meetingweise) &#8212; inkl. Beschl&#252;ssen und offenen Fragen &#252;ber den gesamten Zeitraum. Export als Markdown landet in <code>Wochenbericht/</code> bzw. <code>Monatsbericht/</code>, jeweils neben <code>Meetings/</code> im selben Vault. Ben&#246;tigt bereits erstellte Zusammenfassungen der einzelnen Meetings im Zeitraum.</span></div>
+<div class="row"><span class="label">&#128197; Auswertung &#8250; Bericht</span><span class="value">Linke Leiste &#8222;Auswertung&#8220;, Reiter &#8222;Bericht&#8220;: Hier werden alle Meetings der gew&#228;hlten Woche oder des gew&#228;hlten Monats per KI zu einem Bericht nach Themen konsolidiert (nicht meetingweise) &#8212; inkl. Beschl&#252;ssen und offenen Fragen &#252;ber den gesamten Zeitraum. Export als Markdown landet in <code>Wochenbericht/</code> bzw. <code>Monatsbericht/</code>, jeweils neben <code>Meetings/</code> im selben Vault. Ben&#246;tigt bereits erstellte Zusammenfassungen der einzelnen Meetings im Zeitraum.</span></div>
 <div class="row"><span class="label">Vault automatisch &#246;ffnen</span><span class="value">Einstellungen &#8594; ObsidianAutoOpen &#8212; &#246;ffnet den Vault automatisch beim JohnnyAI-Start</span></div>
 <div class="row"><span class="label">Deep-Links</span><span class="value">JohnnyAI &#246;ffnet exportierte Meetings direkt in Obsidian per <code>obsidian://open</code>-Link &#8212; ein Klick, kein Suchen</span></div>
 
@@ -1089,7 +1089,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
   <tr>
     <td><strong>Installer (.exe)</strong> <span class="badge">Empfohlen</span></td>
     <td>Neuer Rechner, kein vorheriges JohnnyAI</td>
-    <td><code>JohnnyAI-Setup-v2.2.18.exe</code> starten, dem Assistenten folgen. .NET&#8202;8 Desktop Runtime wird automatisch gepr&#252;ft.</td>
+    <td><code>JohnnyAI-Setup-v3.0.0.exe</code> starten, dem Assistenten folgen. .NET&#8202;8 Desktop Runtime wird automatisch gepr&#252;ft.</td>
   </tr>
   <tr>
     <td><strong>Portabel (ZIP)</strong></td>
@@ -1177,14 +1177,18 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <!-- NEUERUNGEN -->
 <div id="tab-neuerungen" class="tab-content">
 
-<h2>v2.2.18 — Build 20261203</h2>
+<h2>v3.0.0 — Build 20261204</h2>
 <table>
   <tr><th style="width:220px">Bereich</th><th>Was ist neu</th></tr>
-  <tr><td><strong>Android-App: Widget und Kachel starten die Aufnahme direkt</strong></td><td>Ein Tipp auf das Widget „Aufnahme“ oder die Schnelleinstellungs-Kachel startet die Aufnahme, ohne die App zu öffnen; ein zweiter Tipp beendet sie. Während der Aufnahme ist das Widget rot, zeigt ein Stopp-Symbol, „Aufnahme läuft“ und die Zeit. Datei <code>JohnnyAI-Mobile-2.2.18.apk</code> im Release auf GitHub.</td></tr>
-  <tr><td><strong>Android-App: Einrichtung prüfen, Akku-Abfrage, Fortsetzen</strong></td><td>In den Einstellungen prüft „Einrichtung prüfen“ Mikrofon, Benachrichtigungen, Akku-Optimierung, OneDrive-Ordner und Schreibrecht. Vor der ersten Aufnahme fragt die App nach der Akku-Optimierung. Unterbrochene Aufnahmen lassen sich mit „Fortsetzen“ weiterführen; das neue Stück wird angehängt.</td></tr>
-  <tr><td><strong>Android-App: Benachrichtigungen</strong></td><td>Die App meldet „Meeting fertig“, „Antwort bereit“ und „Meeting gelöscht“ (Prüfung etwa alle 15 Minuten, solange etwas offen ist).</td></tr>
-  <tr><td><strong>Android-App: Frage an alle Meetings, Meeting löschen</strong></td><td>Vom Handy aus lässt sich eine Frage an alle Meetings stellen (nur mit lokaler KI am PC; die Antwort nennt die Quellen) und ein fertiges Meeting per Löschanfrage am PC löschen. Dafür muss JohnnyAI ab Version 2.2.18 am PC laufen.</td></tr>
-  <tr><td><strong>Android-App: Hilfe je Reiter</strong></td><td>Jede Seite hat oben ein „?“, das direkt den passenden Hilfeabschnitt öffnet; die Hilfe ist nach Reitern gegliedert.</td></tr>
+  <tr><td><strong>Neue Oberfläche: Seiten statt Fenster</strong></td><td>Statistik, Bericht, Einstellungen und Hilfe öffnen nicht mehr als Pop-up-Fenster, sondern als eigene Seiten im Hauptfenster. Alle Seiten haben dieselbe Kopfzeile, dieselben Abstände, Schriften und Reiter (Auswertung, Einstellungen, Hilfe). Beim Wechseln und Laden zeigt ein Lade-Kreisel, dass JohnnyAI arbeitet.</td></tr>
+  <tr><td><strong>Linke Leiste</strong></td><td>Start, Suche, Meetings, Aufgaben, Fragen, Importieren, Auswertung, Obsidian, Einstellungen und Hilfe sind jetzt in einer festen Leiste links erreichbar.</td></tr>
+  <tr><td><strong>Startseite als Übersicht</strong></td><td>Kacheln „Neue Meetings“, „Offene Aufgaben“ und „Braucht dich“ sind anklickbar und führen direkt zur Liste, zu den Aufgaben bzw. zum ersten Fall mit Fehler oder offener Sprecherzuordnung. „Braucht dich“ nennt jedes Meeting einzeln und öffnet es per Klick. Darunter stehen „Zuletzt“ und „Offene Aufgaben“ (die Überschriften sind Links) sowie die aktualisierte Funktionsübersicht.</td></tr>
+  <tr><td><strong>Meetings-Seite mit Übersicht</strong></td><td>Ist links kein Meeting gewählt, zeigt die Seite einen Kalender mit der Anzahl Meetings je Tag (Klick filtert die Liste auf den Tag), „Diese Woche“ als Zeitleiste, die Meeting-Typen des Monats als Balken (Klick filtert auf den Typ), wiederkehrende Meetings (Serien) und „Nachholen“ mit Meetings ohne Zusammenfassung, mit offener Sprecherzuordnung oder mit Fehler samt Knopf „Alle zusammenfassen“.</td></tr>
+  <tr><td><strong>Auswertung: Bericht und Statistik in einer Seite</strong></td><td>Wochen-/Monatsbericht und Statistik liegen als zwei Reiter auf einer Seite mit ausführlicher Beschreibung, was ausgewertet wird. Die Statistik zeigt jetzt immer alle Meetings (nicht nur den gewählten Monat) mit Gesamtzahl, Dauer, Aufnahmen/Importe, Meetings je Monat und häufigsten Sprechern.</td></tr>
+  <tr><td><strong>Meeting-Seite überarbeitet</strong></td><td>Übersichtlichere Kopfzeile, Wellenform unten, Zusatzfunktionen (Ticket, „Nur lokal“, Löschen) im Menü „⋯ Mehr“ und eine kompakte Fehlerkarte.</td></tr>
+  <tr><td><strong>Aufgaben: Meetings abhaken und ein-/ausklappen</strong></td><td>Neben jedem Meeting-Titel gibt es eine Checkbox: Sie hakt alle offenen Aufgaben des Meetings ab (im Reiter „Erledigt“ öffnet sie alle wieder). Der Titel ist ein Link zum Meeting, die Aufgaben sind eingerückt und jedes Meeting lässt sich ein- und ausklappen.</td></tr>
+  <tr><td><strong>Frage an alle Meetings, Stufe 2</strong></td><td>Die Suche findet jetzt auch nach Bedeutung (nicht nur nach Wörtern): Alle Meetings werden lokal indexiert (Modell „bge-m3“ über Ollama, einmaliger Download von ca. 1,2 GB nach Rückfrage). Zusätzlich: Antworten mit Lokal, Groq, Claude oder eigenem Anbieter (Meetings mit „Nur lokal“ werden für die Cloud immer ausgeschlossen, vorher Rückfrage), gespeicherte Antworten mit Quellen, Filter nach Meeting-Typ und Teilnehmer.</td></tr>
+  <tr><td><strong>Neuerungen in der Hilfe vollständig</strong></td><td>Der Reiter „Neuerungen“ zeigt alle Versionen, auch 2.2.17 mit den Detailverbesserungen.</td></tr>
 </table>
 
 <details style="margin:16px 0 8px;border:1px solid #e0e0e0;border-radius:6px;overflow:hidden">
@@ -1346,7 +1350,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 
 </div>
 
-<div class="footer">JohnnyAI v2.2.18 &middot; Diese Datei wird beim Start automatisch aktualisiert.</div>
+<div class="footer">JohnnyAI v3.0.0 &middot; Diese Datei wird beim Start automatisch aktualisiert.</div>
 
 <script>
 function switchTab(id,el) {

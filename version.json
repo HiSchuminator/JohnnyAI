@@ -1,5 +1,5 @@
 {
-  "Version": "2.2.18",
-  "DownloadUrl": "https://github.com/HiSchuminator/JohnnyAI/releases/download/2.2.18/JohnnyAI-2.2.18-build.20261203-portable.zip",
-  "ReleaseNotes": "Android-App „JohnnyAI Mobile“ (APK im Release): Widget und Schnelleinstellungs-Kachel starten und beenden die Aufnahme direkt, ohne die App zu öffnen (Widget zeigt „Aufnahme läuft“ mit Zeit); „Einrichtung prüfen“ in den Einstellungen und Abfrage der Akku-Optimierung; Aufnahme fortsetzen; Benachrichtigungen „Meeting fertig“ und „Antwort bereit“; Frage an alle Meetings und Löschanfrage für Meetings vom Handy aus (nur mit JohnnyAI ab 2.2.18 am PC); Hilfe je Reiter mit „?“. Die App ist noch nicht auf vielen Geräten erprobt."
+  "Version": "3.0.0",
+  "DownloadUrl": "https://github.com/HiSchuminator/JohnnyAI/releases/download/3.0.0/JohnnyAI-3.0.0-build.20261204-portable.zip",
+  "ReleaseNotes": "Neue Oberfläche am PC: Statistik, Bericht, Einstellungen und Hilfe sind jetzt Seiten im Hauptfenster (einheitliche Kopfzeile, Abstände, Schriften, Reiter) mit fester Leiste links und Lade-Kreisel. Startseite mit anklickbaren Kacheln; Meetings-Seite mit Kalender (Klick filtert auf den Tag), Diese Woche, Meeting-Typen, wiederkehrenden Meetings und „Nachholen“; Auswertung mit Bericht und Statistik als Reiter; Aufgaben: Checkbox am Meeting-Titel, Titel als Link, eingerückt und ein-/ausklappbar. Frage an alle Meetings, Stufe 2: Suche nach Bedeutung (lokales Modell bge-m3 über Ollama, Download nach Rückfrage), Antworten mit Lokal oder Cloud (Meetings mit „Nur lokal“ bleiben für die Cloud ausgeschlossen), gespeicherte Antworten, Filter nach Typ und Teilnehmer. Die Android-App bleibt bei Version 2.2.18."
 }
