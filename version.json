@@ -1,5 +1,67 @@
 {
-    "Version":  "3.0.2",
-    "DownloadUrl":  "https://github.com/HiSchuminator/JohnnyAI/releases/download/3.0.2/JohnnyAI-3.0.2-build.20261221-portable.zip",
-    "ReleaseNotes":  "Die Einstellungen sind nach Themen neu geordnet: Allgemein, Aufnahme, Transkription, Sprecher, Zusammenfassung, Kalender und Integrationen. Das HuggingFace-Token steht jetzt im Reiter Sprecher. Die Android-App bleibt bei Version 2.2.18."
+    "Version":  "3.0.3",
+    "DownloadUrl":  "https://github.com/HiSchuminator/JohnnyAI/releases/download/3.0.3/JohnnyAI-3.0.3-build.20261221-portable.zip",
+    "ReleaseNotes":  "Neu: Programm-Update direkt in JohnnyAI installieren (Einstellungen, Programm-Update, Jetzt installieren) – ohne Download im Browser. Android-App 2.2.20: Auto-Update, Einrichtungspruefung und Warnungen bei Aufnahmeproblemen.",
+    "SetupUrl":  "https://github.com/HiSchuminator/JohnnyAI/releases/download/3.0.3/JohnnyAI-Setup-3.0.3.exe",
+    "SetupSha256":  {
+                        "value":  "B5A35E91B82826FA114DA1288DA822745DCCEA6D5AF22C841A07F0DF0AB0F9E9",
+                        "PSPath":  "C:\\Users\\HeikoSchumann\\JohnnyAI-build\\release_local\\hashes-303.txt",
+                        "PSParentPath":  "C:\\Users\\HeikoSchumann\\JohnnyAI-build\\release_local",
+                        "PSChildName":  "hashes-303.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\HeikoSchumann\\JohnnyAI-Source",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "Windows-SSD",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\HeikoSchumann",
+                                           "Drives":  "C"
+                                       },
+                        "ReadCount":  1
+                    },
+    "MobileVersion":  "2.2.20",
+    "MobileApkUrl":  "https://github.com/HiSchuminator/JohnnyAI/releases/download/3.0.3/JohnnyAI-Mobile-2.2.20.apk",
+    "MobileApkSha256":  {
+                            "value":  "73A9EC0FF6B2D30970353F0D267BB7BC16A12F982AC3E028FD5CB56FB1963103",
+                            "PSPath":  "C:\\Users\\HeikoSchumann\\JohnnyAI-build\\release_local\\hashes-303.txt",
+                            "PSParentPath":  "C:\\Users\\HeikoSchumann\\JohnnyAI-build\\release_local",
+                            "PSChildName":  "hashes-303.txt",
+                            "PSDrive":  {
+                                            "CurrentLocation":  "Users\\HeikoSchumann\\JohnnyAI-Source",
+                                            "Name":  "C",
+                                            "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                            "Root":  "C:\\",
+                                            "Description":  "Windows-SSD",
+                                            "MaximumSize":  null,
+                                            "Credential":  "System.Management.Automation.PSCredential",
+                                            "DisplayRoot":  null
+                                        },
+                            "PSProvider":  {
+                                               "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                               "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                               "Name":  "FileSystem",
+                                               "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                               "ModuleName":  "Microsoft.PowerShell.Core",
+                                               "Module":  null,
+                                               "Description":  "",
+                                               "Capabilities":  52,
+                                               "Home":  "C:\\Users\\HeikoSchumann",
+                                               "Drives":  "C"
+                                           },
+                            "ReadCount":  2
+                        },
+    "MobileReleaseNotes":  "Auto-Update (Einstellungen, App-Update), automatische Einrichtungspruefung mit Warnkarte und Warnungen vor und waehrend einer Aufnahme."
 }
