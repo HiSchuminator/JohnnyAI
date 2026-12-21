@@ -1,11 +1,11 @@
 {
     "Version":  "3.0.3",
     "DownloadUrl":  "https://github.com/HiSchuminator/JohnnyAI/releases/download/3.0.3/JohnnyAI-3.0.3-build.20261221-portable.zip",
-    "ReleaseNotes":  "Neu: Programm-Update direkt in JohnnyAI installieren (Einstellungen, Programm-Update, Jetzt installieren) – ohne Download im Browser. Android-App 2.2.20: Auto-Update, Einrichtungspruefung und Warnungen bei Aufnahmeproblemen.",
+    "ReleaseNotes":  "Neu: Programm-Update direkt in JohnnyAI installieren (Einstellungen, Programm-Update, Jetzt installieren) â€“ ohne Download im Browser. Android-App 2.2.20: Auto-Update, Einrichtungspruefung und Warnungen bei Aufnahmeproblemen.",
     "SetupUrl":  "https://github.com/HiSchuminator/JohnnyAI/releases/download/3.0.3/JohnnyAI-Setup-3.0.3.exe",
     "SetupSha256":  "B5A35E91B82826FA114DA1288DA822745DCCEA6D5AF22C841A07F0DF0AB0F9E9",
-    "MobileVersion":  "2.2.20",
-    "MobileApkUrl":  "https://github.com/HiSchuminator/JohnnyAI/releases/download/3.0.3/JohnnyAI-Mobile-2.2.20.apk",
-    "MobileApkSha256":  "73A9EC0FF6B2D30970353F0D267BB7BC16A12F982AC3E028FD5CB56FB1963103",
-    "MobileReleaseNotes":  "Auto-Update (Einstellungen, App-Update), automatische Einrichtungspruefung mit Warnkarte und Warnungen vor und waehrend einer Aufnahme."
+    "MobileVersion":  "2.2.21",
+    "MobileApkUrl":  "https://github.com/HiSchuminator/JohnnyAI/releases/download/mobile-2.2.21/JohnnyAI-Mobile-2.2.21.apk",
+    "MobileApkSha256":  "5FD33D645C27CE02A64017E1288C49906BA54D94FE00FCA0B848A9FDB5B8935B",
+    "MobileReleaseNotes":  "Pfad-Hinweis nach dem Senden, Aufnahme aus Datei hinzufuegen (Notfall-Karte) und 14-Tage-Sicherung gesendeter Aufnahmen."
 }
