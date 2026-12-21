@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JohnnyAI Hilfe &amp; Einrichtung v3.0.1</title>
+<title>JohnnyAI Hilfe &amp; Einrichtung v3.0.2</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:14px;line-height:1.6;color:#1a1a1a;background:#fff;max-width:860px;margin:0 auto;padding:24px 20px 60px}
@@ -34,7 +34,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 </style>
 </head>
 <body>
-<h1>JohnnyAI Hilfe &amp; Einrichtung <span style="font-size:13px;font-weight:400;color:#888">v3.0.1</span></h1>
+<h1>JohnnyAI Hilfe &amp; Einrichtung <span style="font-size:13px;font-weight:400;color:#888">v3.0.2</span></h1>
 <div class="subtitle">Bedienungshinweise und Schritt-f&#252;r-Schritt-Einrichtung</div>
 
 <div class="tabs">
@@ -281,12 +281,12 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <div class="row"><span class="label">&#128228; Meeting exportieren</span><span class="value">Schreibt Zusammenfassung, Aktionspunkte und Transkript als Markdown in den Vault &#8212; direkt im Ordner <code>Meetings/</code> sichtbar</span></div>
 <div class="row"><span class="label">todos-all.md</span><span class="value">JohnnyAI generiert automatisch eine Checkbox-Liste aller Aktionspunkte aus allen Meetings &#8212; nach Person gruppiert. Abhaken in Obsidian wird beim n&#228;chsten Start &#252;bernommen.</span></div>
 <div class="row"><span class="label">&#128197; Auswertung &#8250; Bericht</span><span class="value">Linke Leiste &#8222;Auswertung&#8220;, Reiter &#8222;Bericht&#8220;: Hier werden alle Meetings der gew&#228;hlten Woche oder des gew&#228;hlten Monats per KI zu einem Bericht nach Themen konsolidiert (nicht meetingweise) &#8212; inkl. Beschl&#252;ssen und offenen Fragen &#252;ber den gesamten Zeitraum. Export als Markdown landet in <code>Wochenbericht/</code> bzw. <code>Monatsbericht/</code>, jeweils neben <code>Meetings/</code> im selben Vault. Ben&#246;tigt bereits erstellte Zusammenfassungen der einzelnen Meetings im Zeitraum.</span></div>
-<div class="row"><span class="label">Vault automatisch &#246;ffnen</span><span class="value">Einstellungen &#8594; ObsidianAutoOpen &#8212; &#246;ffnet den Vault automatisch beim JohnnyAI-Start</span></div>
+<div class="row"><span class="label">Vault automatisch &#246;ffnen</span><span class="value">Einstellungen &#8594; Integrationen &#8594; Obsidian: „Obsidian gemeinsam mit JohnnyAI starten“ &#8212; &#246;ffnet den Vault automatisch beim JohnnyAI-Start</span></div>
 <div class="row"><span class="label">Deep-Links</span><span class="value">JohnnyAI &#246;ffnet exportierte Meetings direkt in Obsidian per <code>obsidian://open</code>-Link &#8212; ein Klick, kein Suchen</span></div>
 
 <h2>Confluence Export</h2>
 <p style="padding:4px 12px 8px;font-size:13px;color:#444;line-height:1.6">Meeting-Zusammenfassungen k&#246;nnen direkt in Confluence ver&#246;ffentlicht werden &#8212; inklusive Agenda, Entscheidungen, Action Items und offener Fragen. Der Export &#246;ffnet die erstellte Seite automatisch im Browser.</p>
-<div class="row"><span class="label">Confluence Export</span><span class="value">Erstellt eine neue Seite im gew&#228;hlten Space. Requires: Base URL + Benutzer-E-Mail + Space Key + API Token (Einstellungen &#8594; Speicher &#8594; <strong>Confluence Export</strong>). API Token auf <a href="https://id.atlassian.com/manage-profile/security/api-tokens">id.atlassian.com</a> erstellen.</span></div>
+<div class="row"><span class="label">Confluence Export</span><span class="value">Erstellt eine neue Seite im gew&#228;hlten Space. Requires: Base URL + Benutzer-E-Mail + Space Key + API Token (Einstellungen &#8594; Allgemein &#8594; <strong>Confluence Export</strong>). API Token auf <a href="https://id.atlassian.com/manage-profile/security/api-tokens">id.atlassian.com</a> erstellen.</span></div>
 <div class="tip">&#128161; Exportieren via <strong>&#8599; Exportieren &#8964;</strong>-Button im Summary-Tab. Confluence ist ausgegraut, solange die API-Zugangsdaten in den Einstellungen fehlen.</div>
 
 <h2>Claude-Automationen mit Obsidian</h2>
@@ -351,7 +351,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
     <td>Noch experimentell &#8212; die automatische Sprecheranzahl-Erkennung trifft nicht bei jedem Meeting exakt. Beim Wechsel zu oder von sherpa-onnx m&#252;ssen bereits gelernte Sprecher einmalig neu zugeordnet werden (anderes, nicht kompatibles Stimm-Embedding).</td>
   </tr>
 </table>
-<div class="info">&#8505; <strong>Alternative ohne Python:</strong> Unter Einstellungen &#8594; Sprechererkennung &#8594; Backend steht zus&#228;tzlich <strong>sherpa-onnx</strong> zur Verf&#252;gung &#8212; l&#228;uft komplett in .NET ohne Python-Installation und ohne HuggingFace-Token (nur ein einmaliger ~32&nbsp;MB-Modell-Download &#252;ber den Button in den Einstellungen). Noch experimentell: die automatische Sprecheranzahl-Erkennung trifft nicht bei jedem Meeting exakt. &#9888; Beim Wechsel zu oder von sherpa-onnx werden bereits bekannte Sprecher einmalig nicht mehr automatisch erkannt (anderes Stimm-Embedding) &#8212; danach lernt das jeweilige Backend sie wie gewohnt neu.</div>
+<div class="info">&#8505; <strong>Alternative ohne Python:</strong> Unter Einstellungen &#8594; Sprecher &#8594; Backend steht zus&#228;tzlich <strong>sherpa-onnx</strong> zur Verf&#252;gung &#8212; l&#228;uft komplett in .NET ohne Python-Installation und ohne HuggingFace-Token (nur ein einmaliger ~32&nbsp;MB-Modell-Download &#252;ber den Button in den Einstellungen). Noch experimentell: die automatische Sprecheranzahl-Erkennung trifft nicht bei jedem Meeting exakt. &#9888; Beim Wechsel zu oder von sherpa-onnx werden bereits bekannte Sprecher einmalig nicht mehr automatisch erkannt (anderes Stimm-Embedding) &#8212; danach lernt das jeweilige Backend sie wie gewohnt neu.</div>
 <table>
   <tr><th style="width:200px">Schritt</th><th>Was passiert</th></tr>
   <tr>
@@ -456,7 +456,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <div class="tip">&#128161; <strong>Abh&#228;ngigkeiten pr&#252;fen:</strong> JohnnyAI pr&#252;ft beim Erststart automatisch, welche Komponenten fehlen, und zeigt einen Dialog mit Installationsanleitungen. Jederzeit erneut aufrufbar &#252;ber das Tray-Men&#252; &#8594; <strong>Abh&#228;ngigkeiten pr&#252;fen&nbsp;&#8230;</strong></div>
 
 <h2>2 &middot; Meeting-Ordner (Pflicht)</h2>
-<p style="padding:4px 12px 4px;color:#333">Einstellungen &#8594; Speicher &#8594; <strong>Meeting-Ordner</strong></p>
+<p style="padding:4px 12px 4px;color:#333">Einstellungen &#8594; Allgemein &#8594; <strong>Meeting-Ordner</strong></p>
 <p style="padding:0 12px 6px;font-size:12px;color:#555">Standard-Pfad (wird automatisch erkannt):</p>
 <div class="path">%OneDrive%\Meetings</div>
 <div class="tip">&#128161; Empfehlung: OneDrive- oder Netzwerkpfad w&#228;hlen, damit Meetings auf mehreren Rechnern sichtbar sind.</div>
@@ -466,14 +466,14 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <ol class="checklist">
   <li><strong>JohnnyAI.exe starten</strong> &#8212; beim ersten Start pr&#252;ft JohnnyAI automatisch alle Abh&#228;ngigkeiten und zeigt einen Einrichtungs-Dialog. Jederzeit erneut aufrufbar: Tray-Symbol &#8594; <strong>Abh&#228;ngigkeiten pr&#252;fen&nbsp;&#8230;</strong></li>
   <li>Optional: Python 3.10&#8211;3.12 installieren und <code>pip install pyannote.audio faster-whisper</code> ausf&#252;hren &#8212; nur n&#246;tig f&#252;r Sprechererkennung und Python-Transkriptions-Backends. Der Dialog zeigt genaue Installationsanleitungen.</li>
-  <li>Einstellungen &#8594; Speicher: Meeting-Ordner auf OneDrive- oder Netzwerkpfad setzen</li>
-  <li>Einstellungen &#8594; Speicher: Mein Name eintragen</li>
-  <li>Einstellungen &#8594; Modelle: Transkriptions-Backend auf <strong>Auto</strong> stellen (empfohlen, werkseitig ist stattdessen OpenAI API voreingestellt) &#8212; JohnnyAI w&#228;hlt automatisch das schnellste verf&#252;gbare Backend. Optional manuell festlegen: &#x2601;&#xFE0F;&nbsp;Cloud (OpenAI API / NVIDIA NIM / Groq), &#x1F5A5;&#xFE0F;&nbsp;GPU (NVIDIA Lokal / AMD ROCm / Intel OpenVINO), &#x1F4BB;&nbsp;CPU (faster-whisper / Moonshine / Whisper.net)</li>
-  <li>Einstellungen &#8594; Modelle: LLM-Provider auf <strong>Auto</strong> stellen (empfohlen, werkseitig ist stattdessen Ollama voreingestellt) &#8212; optional API-Key f&#252;r Groq, Mistral oder OpenAI eintragen f&#252;r schnellere Cloud-Zusammenfassungen</li>
+  <li>Einstellungen &#8594; Allgemein: Meeting-Ordner auf OneDrive- oder Netzwerkpfad setzen</li>
+  <li>Einstellungen &#8594; Allgemein: Mein Name eintragen</li>
+  <li>Einstellungen &#8594; Transkription: Transkriptions-Backend auf <strong>Auto</strong> stellen (empfohlen, werkseitig ist stattdessen OpenAI API voreingestellt) &#8212; JohnnyAI w&#228;hlt automatisch das schnellste verf&#252;gbare Backend. Optional manuell festlegen: &#x2601;&#xFE0F;&nbsp;Cloud (OpenAI API / NVIDIA NIM / Groq), &#x1F5A5;&#xFE0F;&nbsp;GPU (NVIDIA Lokal / AMD ROCm / Intel OpenVINO), &#x1F4BB;&nbsp;CPU (faster-whisper / Moonshine / Whisper.net)</li>
+  <li>Einstellungen &#8594; Zusammenfassung: LLM-Provider auf <strong>Auto</strong> stellen (empfohlen, werkseitig ist stattdessen Ollama voreingestellt) &#8212; optional API-Key f&#252;r Groq, Mistral oder OpenAI eintragen f&#252;r schnellere Cloud-Zusammenfassungen</li>
   <li>Einstellungen &#8594; Prompts: Meeting-Typen-Prompts nach Bedarf anpassen, optional Agenda-Punkte und Sektionen (welche Abschnitte der LLM erzeugen soll) je Typ eintragen</li>
   <li>Einstellungen &#8594; Kalender: Outlook COM aktivieren</li>
-  <li>Einstellungen &#8594; Darstellung: Design w&#228;hlen (Hell / Dunkel) und optional Erinnerung an offene Action Items aktivieren</li>
-  <li>Optional: Einstellungen &#8594; Speicher &#8594; <strong>Teams &#8212; Action Items posten</strong>: Incoming-Webhook-URL eintragen f&#252;r den Export in einen Teams-Kanal</li>
+  <li>Einstellungen &#8594; Allgemein &#8594; Darstellung: Design w&#228;hlen (Hell / Dunkel) und optional Erinnerung an offene Action Items aktivieren</li>
+  <li>Optional: Einstellungen &#8594; Integrationen &#8594; <strong>Teams &#8212; Action Items posten</strong>: Incoming-Webhook-URL eintragen f&#252;r den Export in einen Teams-Kanal</li>
   <li>Optional: Autostart aktivieren (minimiert starten)</li>
   <li><strong>Einstellungen speichern &#8212; JohnnyAI ist bereit &#127881;</strong></li>
 </ol>
@@ -484,7 +484,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <div id="tab-konfiguration" class="tab-content">
 
 <h2>Transkription &#8594; Backend w&#228;hlen</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Modelle &#8594; <strong>Transkription</strong></p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Transkription &#8594; <strong>Transkription</strong></p>
 <p style="padding:0 12px 8px;font-size:13px;color:#444;line-height:1.6">Alle Backends &#252;bernehmen ausschlie&#223;lich die <strong>Transkription</strong> (Audio &#8594; Text). Diarisierung und Zusammenfassung laufen unabh&#228;ngig davon mit den separat gew&#228;hlten Modellen. Die Backends sind nach Prozessorbereich gruppiert &#8212; schnellste zuerst.</p>
 <table>
   <tr><th style="width:220px">Backend</th><th>Wann verwenden?</th><th>Kosten / Einrichtung</th></tr>
@@ -569,7 +569,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <div class="info">&#8505; Lokale Modelle werden beim ersten Start automatisch heruntergeladen nach: <code>%LOCALAPPDATA%\JohnnyAI\WhisperModels</code></div>
 
 <h2>Transkription &#8594; Auto (schnellstes Backend)</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Modelle &#8594; <strong>Auto (empfohlen)</strong></p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Transkription &#8594; <strong>Auto (empfohlen)</strong></p>
 <p style="padding:0 12px 8px;font-size:13px;color:#444;line-height:1.6">Im Auto-Modus testet JohnnyAI beim ersten Meeting der Sitzung automatisch alle verf&#252;gbaren Backends in Geschwindigkeitsreihenfolge und w&#228;hlt das schnellste, das bereit ist.</p>
 <p style="padding:0 12px 4px;font-size:13px;font-weight:600;color:#333">Reihenfolge der Pr&#252;fung (schnellste zuerst):</p>
 <table>
@@ -589,21 +589,21 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <div class="tip">&#128161; Auto ist die beste Wahl f&#252;r die meisten Nutzer. Wer immer dasselbe Backend verwenden m&#246;chte (z.&nbsp;B. immer OpenAI f&#252;r maximale Geschwindigkeit), sollte es manuell festlegen &#8212; dann entf&#228;llt das Probing.</div>
 
 <h2>Transkription &#8594; Lokal (Whisper)</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Modelle &#8594; <strong>Lokal (Whisper)</strong></p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Transkription &#8594; <strong>Lokal (Whisper)</strong></p>
 <div class="row"><span class="label">Wof&#252;r?</span><span class="value">Ausschlie&#223;lich Transkription (Audio &#8594; Text) &#8212; deutsche und gemischte Meetings, l&#228;uft vollst&#228;ndig auf dem Rechner</span></div>
 <div class="row"><span class="label">Einrichtung</span><span class="value">Kein API-Key n&#246;tig &#8212; Modell wird beim ersten Start automatisch heruntergeladen (~632 MB)</span></div>
 <div class="row"><span class="label">Kosten</span><span class="value">Kostenlos &#8212; kein Internet n&#246;tig, keine Daten werden &#252;bertragen</span></div>
 <div class="tip">&#128161; Beste Wahl f&#252;r den t&#228;glichen Einsatz &#8212; insbesondere bei deutschen und gemischten Meetings.</div>
 
 <h2>Transkription &#8594; OpenAI API (Whisper)</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Modelle &#8594; <strong>OpenAI API</strong></p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Transkription &#8594; <strong>OpenAI API</strong></p>
 <div class="row"><span class="label">Wof&#252;r?</span><span class="value">Ausschlie&#223;lich Transkription (Audio &#8594; Text) &#8212; schnelle Cloud-Transkription, gute Qualit&#228;t auf Deutsch und Englisch</span></div>
 <div class="row"><span class="label">Einrichtung</span><span class="value">OpenAI API-Key unter <a href="https://platform.openai.com/api-keys">platform.openai.com/api-keys</a> erstellen &#8594; in Einstellungen eintragen</span></div>
 <div class="row"><span class="label">Kosten</span><span class="value">Ca. 0,006&nbsp;$/min &#8212; nutzungsbasiert, kein Abo n&#246;tig</span></div>
 <div class="tip">&#128161; Ca. 30&#215; schneller als die lokale Variante &#8212; sinnvoll wenn viele Meetings in kurzer Zeit verarbeitet werden sollen.</div>
 
 <h2>Transkription &#8594; NVIDIA NIM API &#x1F680;</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Modelle &#8594; <strong>NVIDIA NIM API &#x1F680;</strong> &#8594; Modell w&#228;hlen</p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Transkription &#8594; <strong>NVIDIA NIM API &#x1F680;</strong> &#8594; Modell w&#228;hlen</p>
 <div class="row"><span class="label">Wof&#252;r?</span><span class="value">Transkription &#252;ber die NVIDIA-Cloud &#8212; kein lokaler Rechenaufwand, sehr schnell</span></div>
 <div class="row"><span class="label">Einrichtung</span><span class="value"><a href="https://build.nvidia.com">build.nvidia.com</a> &#8594; einloggen &#8594; <strong>Get API Key</strong> &#8594; Key (beginnt mit <code>nvapi-</code>) in Einstellungen eintragen &#8594; Verbindung testen</span></div>
 <div class="row"><span class="label">Kosten</span><span class="value">1.000 Credits/Monat kostenlos &#8212; ca. 60&#8211;80 Credits pro Stunde Audio</span></div>
@@ -624,14 +624,14 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 </table>
 
 <h2>Transkription &#8594; NVIDIA Lokal &#x1F4BB;</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Modelle &#8594; <strong>NVIDIA Lokal &#x1F4BB;</strong> &#8594; Modell w&#228;hlen</p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Transkription &#8594; <strong>NVIDIA Lokal &#x1F4BB;</strong> &#8594; Modell w&#228;hlen</p>
 <div class="row"><span class="label">Wof&#252;r?</span><span class="value">Gleiche Modelle wie Cloud (Parakeet oder Canary) &#8212; l&#228;uft vollst&#228;ndig auf dem Rechner, kein API-Key n&#246;tig</span></div>
 <div class="row"><span class="label">Einrichtung</span><span class="value">1.&nbsp;Python installieren &#8594; 2.&nbsp;<code>pip install transformers torch torchaudio</code> &#8594; 3.&nbsp;Python-Pfad in Einstellungen eintragen &#8594; 4.&nbsp;<strong>Pr&#252;fen</strong> klicken &#8594; 5.&nbsp;Modell-Download beim ersten Start (Parakeet ~4 GB, Canary ~2 GB &#8212; einmalig)</span></div>
 <div class="row"><span class="label">Kosten</span><span class="value">Kostenlos &#8212; kein API-Key, nach dem Download kein Internet n&#246;tig</span></div>
 <div class="tip">&#128161; NVIDIA-GPU empfohlen &#8212; deutlich schneller als CPU. F&#252;r deutsche Meetings <strong>Canary-1B</strong> w&#228;hlen. Canary lokal ben&#246;tigt alternativ: <code>pip install nemo_toolkit[asr]</code></div>
 
 <h2>Transkription &#8594; faster-whisper &#x1F3C3; (CPU)</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Modelle &#8594; <strong>faster-whisper &#x1F3C3; (CPU)</strong> &#8594; Modellgr&#246;&#223;e w&#228;hlen</p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Transkription &#8594; <strong>faster-whisper &#x1F3C3; (CPU)</strong> &#8594; Modellgr&#246;&#223;e w&#228;hlen</p>
 <div class="row"><span class="label">Wof&#252;r?</span><span class="value">Schnellste lokale Transkription ohne GPU. L&#228;uft auf CPU mit int8-Quantisierung &#8212; deutlich flotter als Whisper.net. Automatische Spracherkennung. Empfohlen wenn keine NVIDIA-GPU vorhanden ist.</span></div>
 <div class="row"><span class="label">Einrichtung</span><span class="value">1.&nbsp;Python installieren &#8594; 2.&nbsp;<code>pip install faster-whisper</code> &#8594; 3.&nbsp;Python-Pfad in Einstellungen (gleicher Pfad wie NVIDIA Lokal) &#8594; 4.&nbsp;Modellgr&#246;&#223;e w&#228;hlen &#8594; Modell wird beim ersten Start automatisch heruntergeladen</span></div>
 <div class="row"><span class="label">Speicherpfad</span><span class="value">Modelle werden ohne Symlinks gespeichert unter: <code>%LOCALAPPDATA%\JohnnyAI\faster_whisper_models\</code></span></div>
@@ -664,7 +664,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <div class="tip">&#128161; Bei einem Ryzen 7 und &#228;hnlicher CPU: <code>large-v3</code> transkribiert 1 Stunde Audio in ca. 10&#8211;15 Minuten &#8212; im Hintergrund, w&#228;hrend das n&#228;chste Meeting l&#228;uft.</div>
 
 <h2>Transkription &#8594; AMD GPU &#x1F534; (faster-whisper + ROCm)</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Modelle &#8594; <strong>AMD GPU &#x1F534;</strong> &#8594; Modellgr&#246;&#223;e w&#228;hlen</p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Transkription &#8594; <strong>AMD GPU &#x1F534;</strong> &#8594; Modellgr&#246;&#223;e w&#228;hlen</p>
 <div class="row"><span class="label">Wof&#252;r?</span><span class="value">faster-whisper mit AMD GPU-Beschleunigung &#8212; 5&#8211;20&#215; schneller als CPU. Kompatibel mit AMD Radeon RX 6000, 7000 und 9000 (RDNA 2/3/4). Ben&#246;tigt ROCm-f&#228;higes PyTorch.</span></div>
 <div class="row"><span class="label">Einrichtung</span><span class="value">1.&nbsp;Python installieren &#8594; 2.&nbsp;ROCm-PyTorch installieren (Befehl unter <a href="https://pytorch.org/get-started/locally/">pytorch.org/get-started/locally/</a> w&#228;hlen: ROCm) &#8594; 3.&nbsp;<code>pip install faster-whisper</code> &#8594; 4.&nbsp;Python-Pfad in Einstellungen eintragen &#8594; 5.&nbsp;Modellgr&#246;&#223;e w&#228;hlen</span></div>
 <div class="row"><span class="label">Speicherpfad</span><span class="value">Modelle unter: <code>%LOCALAPPDATA%\JohnnyAI\faster_whisper_models\</code></span></div>
@@ -673,7 +673,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <div class="warn">&#9888; ROCm ist offiziell f&#252;r Linux ausgelegt. Unter Windows ist die ROCm-Unterst&#252;tzung begrenzt &#8212; nur Radeon RX 6000/7000/9000 werden unterst&#252;tzt. Bei Problemen faster-whisper CPU als Fallback verwenden.</div>
 
 <h2>Transkription &#8594; Intel GPU/NPU &#x1F535; (faster-whisper + OpenVINO)</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Modelle &#8594; <strong>Intel GPU/NPU &#x1F535;</strong> &#8594; Modellgr&#246;&#223;e w&#228;hlen</p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Transkription &#8594; <strong>Intel GPU/NPU &#x1F535;</strong> &#8594; Modellgr&#246;&#223;e w&#228;hlen</p>
 <div class="row"><span class="label">Wof&#252;r?</span><span class="value">faster-whisper mit Intel-Beschleunigung &#8212; 3&#8211;10&#215; schneller als CPU. Kompatibel mit Intel Arc-Grafikkarten und Intel Iris Xe / NPU (Intel Core Ultra, 12.&nbsp;Gen+). L&#228;uft auf GPU oder NPU je nach Verf&#252;gbarkeit.</span></div>
 <div class="row"><span class="label">Einrichtung</span><span class="value">1.&nbsp;Python installieren &#8594; 2.&nbsp;<code>pip install faster-whisper openvino</code> &#8594; 3.&nbsp;Python-Pfad in Einstellungen eintragen &#8594; 4.&nbsp;Modellgr&#246;&#223;e w&#228;hlen</span></div>
 <div class="row"><span class="label">Speicherpfad</span><span class="value">Modelle unter: <code>%LOCALAPPDATA%\JohnnyAI\faster_whisper_models\</code></span></div>
@@ -681,7 +681,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <div class="tip">&#128161; Empfohlene Modellgr&#246;&#223;e: <code>large-v3</code> f&#252;r beste Qualit&#228;t. Besonders interessant f&#252;r Laptops mit Intel Core Ultra (Meteor Lake / Lunar Lake) &#8212; die integrierte NPU &#252;bernimmt die Transkription ohne GPU-Auslastung.</div>
 
 <h2>Zusammenfassung &#8594; LLM-Provider</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Modelle &#8594; <strong>Zusammenfassung (LLM)</strong></p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; <strong>Zusammenfassung (LLM)</strong></p>
 <p style="padding:0 12px 8px;font-size:13px;color:#444;line-height:1.6">Der LLM-Provider erstellt ausschlie&#223;lich die <strong>KI-Zusammenfassung</strong> aus dem fertigen Transkript. Transkription und Diarisierung laufen unabh&#228;ngig davon.</p>
 <div class="info">&#8505; <strong>Wie w&#228;hlen?</strong><br>
 &#x2022; <strong>Einfachste Variante:</strong> <em>Auto</em> lassen &#8212; JohnnyAI nutzt automatisch den besten verf&#252;gbaren Provider. Einfach API-Key f&#252;r Groq, OpenAI, Mistral oder Claude hinterlegen, fertig.<br>
@@ -732,7 +732,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <div class="tip">&#128161; Empfehlung: <strong>Auto</strong> &#8212; JohnnyAI w&#228;hlt automatisch den besten verf&#252;gbaren Provider (Groq &#8594; OpenAI &#8594; Mistral &#8594; Claude &#8594; Ollama). Einfach API-Key f&#252;r Groq, OpenAI, Mistral oder Claude hinterlegen und &bdquo;Auto&ldquo; w&#228;hlen &#8212; kein weiteres Umkonfigurieren n&#246;tig wenn sich verf&#252;gbare Keys &#228;ndern.</div>
 
 <h2>Zusammenfassung &#8594; Auto (empfohlen)</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Modelle &#8594; <strong>Zusammenfassung (LLM) &#8594; Auto</strong></p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; <strong>Zusammenfassung (LLM) &#8594; Auto</strong></p>
 <div class="row"><span class="label">Wof&#252;r?</span><span class="value">Automatische Auswahl des besten verf&#252;gbaren LLM-Providers &#8212; kein manuelles Umkonfigurieren n&#246;tig</span></div>
 <div class="row"><span class="label">Priorit&#228;t</span><span class="value">1. Groq (wenn API-Key hinterlegt) &#8594; 2. OpenAI (wenn API-Key hinterlegt) &#8594; 3. Mistral (wenn API-Key hinterlegt) &#8594; 4. Claude (wenn API-Key hinterlegt) &#8594; 5. Ollama (immer verf&#252;gbar)</span></div>
 <div class="row"><span class="label">Overlay-Anzeige</span><span class="value">Zeigt &#8222;Auto &#8594; Groq&#8220; / &#8222;Auto &#8594; OpenAI gpt-4o-mini&#8220; / &#8222;Auto &#8594; Mistral AI&#8220; / &#8222;Auto &#8594; Claude claude-sonnet-5&#8220; / &#8222;Auto &#8594; Ollama llama3.2:3b&#8220; je nach gew&#228;hltem Provider</span></div>
@@ -741,7 +741,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <div class="tip">&#128161; Einfach Groq-, OpenAI-, Mistral- oder Claude-API-Key hinterlegen und LLM-Provider auf &bdquo;Auto&ldquo; lassen &#8212; JohnnyAI nutzt dann automatisch den schnellsten verf&#252;gbaren Cloud-Provider und f&#228;llt auf Ollama zur&#252;ck, wenn kein Key vorhanden ist.</div>
 
 <h2>Zusammenfassung &#8594; Mistral</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Modelle &#8594; <strong>Zusammenfassung (LLM) &#8594; Mistral</strong></p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; <strong>Zusammenfassung (LLM) &#8594; Mistral</strong></p>
 <div class="row"><span class="label">Wof&#252;r?</span><span class="value">KI-Zusammenfassung aus dem Transkript &#8212; schnellste Cloud-Option, gute Qualit&#228;t auf Deutsch und Englisch</span></div>
 <div class="row"><span class="label">Geschwindigkeit</span><span class="value">&#9889; 5&#8211;15&nbsp;Sek. f&#252;r ein einstündiges Meeting &#8212; l&#228;uft parallel zur n&#228;chsten Aufnahme im Hintergrund</span></div>
 <div class="row"><span class="label">Einrichtung</span><span class="value">API-Key unter <a href="https://console.mistral.ai">console.mistral.ai</a> erstellen &#8594; in Einstellungen eintragen &#8594; Verbindung testen</span></div>
@@ -749,7 +749,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <div class="tip">&#128161; Empfohlene Wahl f&#252;r den t&#228;glichen Einsatz &#8212; bestes Preis-Leistungs-Verh&#228;ltnis und k&#252;rzeste Wartezeit.</div>
 
 <h2>Zusammenfassung &#8594; OpenAI (ChatGPT)</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Modelle &#8594; <strong>Zusammenfassung (LLM) &#8594; OpenAI / ChatGPT</strong></p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; <strong>Zusammenfassung (LLM) &#8594; OpenAI / ChatGPT</strong></p>
 <div class="row"><span class="label">Wof&#252;r?</span><span class="value">KI-Zusammenfassung aus dem Transkript &#8212; h&#246;chste Qualit&#228;t, sehr gutes Deutsch</span></div>
 <div class="row"><span class="label">Geschwindigkeit</span><span class="value">&#9889; 10&#8211;25&nbsp;Sek. f&#252;r ein einstündiges Meeting (gpt-4o-mini schneller, gpt-4o etwas langsamer)</span></div>
 <div class="row"><span class="label">Einrichtung</span><span class="value">API-Key unter <a href="https://platform.openai.com/api-keys">platform.openai.com/api-keys</a> erstellen &#8594; in Einstellungen eintragen &#8594; Modell w&#228;hlen</span></div>
@@ -757,7 +757,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <div class="tip">&#128161; Ideal f&#252;r besonders wichtige Meetings oder wenn die h&#246;chste Zusammenfassungsqualit&#228;t gefragt ist.</div>
 
 <h2>Zusammenfassung &#8594; Claude</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Modelle &#8594; <strong>Zusammenfassung (LLM) &#8594; Claude</strong></p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; <strong>Zusammenfassung (LLM) &#8594; Claude</strong></p>
 <div class="row"><span class="label">Wof&#252;r?</span><span class="value">KI-Zusammenfassung aus dem Transkript &#8212; sehr hohe Qualit&#228;t auf Deutsch und Englisch, Alternative zu OpenAI</span></div>
 <div class="row"><span class="label">Geschwindigkeit</span><span class="value">&#9889; 3&#8211;10&nbsp;Sek. f&#252;r ein einst&#252;ndiges Meeting</span></div>
 <div class="row"><span class="label">Einrichtung</span><span class="value">API-Key unter <a href="https://console.anthropic.com">console.anthropic.com</a> erstellen &#8594; in Einstellungen eintragen &#8594; Modell optional anpassen</span></div>
@@ -766,7 +766,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <div class="tip">&#128161; Gute Alternative zu OpenAI, falls bereits ein Claude-API-Key vorhanden ist.</div>
 
 <h2>Zusammenfassung &#8594; Eigener Anbieter (OpenAI-kompatibel)</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Modelle &#8594; <strong>Zusammenfassung (LLM) &#8594; Eigener Anbieter</strong></p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; <strong>Zusammenfassung (LLM) &#8594; Eigener Anbieter</strong></p>
 <div class="row"><span class="label">Wof&#252;r?</span><span class="value">Jeder Dienst, der die OpenAI-Schnittstelle (<code>chat/completions</code>) spricht &#8212; z.&nbsp;B. Scaleway, IONOS, STACKIT (EU-Hosting), Cerebras, OpenRouter oder Gemini. Auch ein eigener Server im Netzwerk.</span></div>
 <div class="row"><span class="label">Einrichtung</span><span class="value">Anzeigename, <strong>Basis-URL</strong> (bis einschlie&#223;lich <code>/v1</code>, z.&nbsp;B. <code>https://api.scaleway.ai/v1</code>), <strong>Modell</strong> (genau der Name aus der Modell&#252;bersicht des Anbieters) und <strong>API-Key</strong> eintragen &#8594; <strong>Testen</strong>. Der Test sendet eine echte Anfrage mit einem Token und zeigt bei Fehlern die Meldung des Anbieters.</span></div>
 <div class="row"><span class="label">Max. Antwortl&#228;nge</span><span class="value">Standard 8192 Tokens. Meldet der Anbieter z.&nbsp;B. &#8222;max_tokens too large&#8220;, den Wert senken (etwa 4096).</span></div>
@@ -774,7 +774,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <div class="warn">&#9888; <strong>Typische Fehler:</strong> <em>401/403</em> &#8212; beim Anbieter fehlt eine Berechtigung (z.&nbsp;B. eine Policy f&#252;r die Generative-APIs) oder es wurde statt des <strong>Secret Keys</strong> die Key-Kennung eingetragen. <em>429</em> &#8212; Kontingent pro Minute oder Konto-Limit erreicht (oft bei Konten ohne hinterlegte Zahlungsmethode).</div>
 
 <h2>Zusammenfassung &#8594; Erlaubte Cloud-Anbieter (Datenschutz)</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Modelle &#8594; <strong>Zusammenfassung (LLM) &#8594; Erlaubte Cloud-Anbieter</strong></p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; <strong>Zusammenfassung (LLM) &#8594; Erlaubte Cloud-Anbieter</strong></p>
 <div class="row"><span class="label">Wof&#252;r?</span><span class="value">Legt fest, welche Cloud-Anbieter Transkripte bzw. Audio erhalten d&#252;rfen. Ein nicht angehakter Anbieter wird im Modus &#8222;Auto&#8220; und in der Ausweichkette gar nicht erst kontaktiert &#8212; auch nicht als letzter Ausweg.</span></div>
 <div class="row"><span class="label">Standard</span><span class="value">Groq und Claude sind angehakt, alle anderen nicht. Ollama (lokal) ist immer erlaubt.</span></div>
 <div class="row"><span class="label">Ausdr&#252;ckliche Wahl</span><span class="value">Ein Anbieter, den Sie selbst als Zusammenfassungs-Anbieter ausw&#228;hlen (nicht &#8222;Auto&#8220;), gilt als erlaubt &#8212; die Auswahl ist die Freigabe.</span></div>
@@ -782,7 +782,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <div class="tip">&#128161; Neue oder noch nicht gepr&#252;fte Anbieter erst anhaken, wenn gekl&#228;rt ist, welche Daten dorthin &#252;bertragen werden d&#252;rfen.</div>
 
 <h2>Zusammenfassung &#8594; Ollama (lokal)</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Modelle &#8594; <strong>Zusammenfassung (LLM) &#8594; Ollama</strong></p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; <strong>Zusammenfassung (LLM) &#8594; Ollama</strong></p>
 <div class="row"><span class="label">Wof&#252;r?</span><span class="value">KI-Zusammenfassung aus dem Transkript &#8212; vollst&#228;ndig lokal, kein Internet, datenschutzkonform</span></div>
 <div class="row"><span class="label">Geschwindigkeit</span><span class="value">&#128011; 2&#8211;10&nbsp;Min. mit dedizierter GPU (NVIDIA RTX 3060+), 5&#8211;30&nbsp;Min. auf CPU &#8212; stark abh&#228;ngig vom Modell und Hardware. Deutlich langsamer als Cloud-Provider.</span></div>
 <div class="row"><span class="label">Einrichtung</span><span class="value">Ollama unter <a href="https://ollama.com">ollama.com</a> installieren &#8594; Terminal: <code>ollama pull llama3.2:3b</code> &#8594; URL und Modell in Einstellungen best&#228;tigen</span></div>
@@ -809,7 +809,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <div class="tip">&#128161; Beispiele: Standup-Vorlage &#8594; nur Action Items + Offene Fragen aktiv. Sales-Call-Vorlage &#8594; nur Zusammenfassung + Entscheidungen + Action Items. Default &#8594; alle Sektionen (kein H&#228;kchen n&#246;tig).</div>
 
 <h2>Zweikanaliger Modus (Dual-Channel-Transkription)</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Modelle &#8594; <strong>Zweikanaliger Modus (Mikrofon + Loopback getrennt transkribieren)</strong></p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Transkription &#8594; <strong>Zweikanaliger Modus (Mikrofon + Loopback getrennt transkribieren)</strong></p>
 <p style="padding:0 12px 8px;font-size:13px;color:#444;line-height:1.6">Im Dual-Channel-Modus werden Mikrofon und System-Audio <strong>separat</strong> transkribiert und danach zusammengef&#252;hrt. Das eliminiert Echo-&#220;berlagerungen, bei denen JohnnyAI die eigene Stimme doppelt erkennt &#8212; einmal direkt vom Mikrofon und einmal als Echo im System-Audio.</p>
 <div class="row"><span class="label">Wann sinnvoll?</span><span class="value">Bei Meetings ohne Kopfh&#246;rer &#8212; wenn eigene Stimme und Gegenseite &#252;ber denselben Lautsprecher ausgegeben werden. Mit Kopfh&#246;rer ist Dual-Channel in der Regel nicht n&#246;tig.</span></div>
 <div class="row"><span class="label">Ablauf</span><span class="value">Mikrofon-Audio und System-Audio werden als separate Dateien transkribiert, danach nach Zeitstempel zusammengef&#252;hrt &#8212; jeder Sprecher erscheint nur einmal im Transkript</span></div>
@@ -817,25 +817,25 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <div class="tip">&#128161; Standard (deaktiviert) eignet sich f&#252;r die meisten Setups. Dual-Channel nur aktivieren, wenn Echo-Doppelungen im Transkript st&#246;ren.</div>
 
 <h2>Datenschutz &#8212; Verschl&#252;sselung &amp; Offline-Modus</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Speicher</p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Allgemein</p>
 <div class="row"><span class="label">Transkripte/Zusammenfassungen verschl&#252;sseln</span><span class="value">Verschl&#252;sselt Transkript, Zusammenfassung und Agenda jedes Meetings mit Windows' eigenem Datenschutz-Mechanismus (DPAPI) &#8212; nur unter dem eigenen Windows-Benutzerkonto auf diesem Rechner lesbar. Gilt ab dem n&#228;chsten Speichern; bereits vorhandene Dateien werden nicht r&#252;ckwirkend verschl&#252;sselt.</span></div>
 <div class="row"><span class="label">Offline-Modus &#8212; keine Cloud-Verbindungen</span><span class="value">Blockiert alle ausgehenden API-Aufrufe: Transkription und Zusammenfassung laufen dann ausschlie&#223;lich &#252;ber lokale Backends (Whisper.net/faster-whisper, Ollama), Kalender-Synchronisation und Teams-@Mentions werden pausiert. Cloud-Optionen erscheinen ausgegraut, eine zuvor gew&#228;hlte Cloud-Option wird automatisch auf die lokale Variante umgestellt.</span></div>
 <div class="tip">&#128161; Offline-Modus eignet sich f&#252;r besonders vertrauliche Meetings oder wenn kein Internetzugang verf&#252;gbar ist &#8212; alle Kernfunktionen (Aufnahme, Transkription, Zusammenfassung, Sprechererkennung) funktionieren weiterhin lokal.</div>
 
 <h2>Zuverl&#228;ssigkeit &#8212; Fallback &amp; Auto-Retry</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Modelle</p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Transkription</p>
 <div class="row"><span class="label">Bei Cloud-Fehler auf lokale Transkription zur&#252;ckfallen</span><span class="value">Schl&#228;gt die gew&#228;hlte Cloud-Transkription fehl (z.&nbsp;B. Netzwerkproblem, abgelaufener Key), transkribiert JohnnyAI lokal weiter, statt die Verarbeitung abzubrechen: mit faster-whisper (auf der Grafikkarte, falls eine nutzbare vorhanden ist, sonst auf der CPU mit der Startgr&#246;&#223;e aus den Einstellungen), nur ohne faster-whisper mit dem eingebetteten Whisper.net. Bei Groq werden vorher Verbindungsabbr&#252;che bis zu drei Mal wiederholt; bereits fertig transkribierte Teile bleiben erhalten. Im Meeting steht, womit tats&#228;chlich transkribiert wurde.</span></div>
 <div class="row"><span class="label">Auto-Retry bei Verbindungsfehlern (Minuten)</span><span class="value">Bei vor&#252;bergehenden Netzwerkfehlern wartet JohnnyAI die eingestellte Zeit und versucht es automatisch erneut &#8212; maximal 3&nbsp;Versuche. Wert 0 deaktiviert Auto-Retry.</span></div>
 <div class="tip">&#128161; Beide Optionen greifen nur bei tats&#228;chlichen Fehlern (Netzwerk, Server, Timeout) &#8212; eine erfolgreiche Verarbeitung wird davon nicht beeinflusst.</div>
 
 <h2>Sprachen &#8212; Transkription &amp; Ausgabe</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Modelle</p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Transkription</p>
 <div class="row"><span class="label">Audio-Sprache (Transkription)</span><span class="value">Sprache des gesprochenen Audios &#8212; wird an Backends weitergegeben, die eine explizite Sprachangabe unterst&#252;tzen oder ben&#246;tigen (z.&nbsp;B. Canary-1B). Parakeet-TDT transkribiert ausschlie&#223;lich Englisch, faster-whisper erkennt die Sprache i.&nbsp;d.&nbsp;R. automatisch.</span></div>
 <div class="row"><span class="label">Ausgabesprache (Zusammenfassung &amp; UI)</span><span class="value">Sprache der von der KI erzeugten Zusammenfassung, Action Items usw. Gilt ab dem n&#228;chsten Meeting.</span></div>
 <div class="row"><span class="label">Nicht-deutsche Transkripte automatisch &#252;bersetzen</span><span class="value">&#220;bersetzt englische oder gemischtsprachige Transkripte vor der Zusammenfassung automatisch ins Deutsche &#8212; das Original-Transkript bleibt davon unber&#252;hrt gespeichert</span></div>
 
 <h2>Audioger&#228;te &amp; Pegeltest</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Speicher</p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Allgemein</p>
 <div class="row"><span class="label">Audio-Ausgabeger&#228;t (Loopback)</span><span class="value">Ger&#228;t, dessen Systemton aufgenommen wird &#8212; z.&nbsp;B. das Headset, &#252;ber das Teams l&#228;uft. Standard: Windows-Standardausgabe.</span></div>
 <div class="row"><span class="label">Mikrofon-Ger&#228;t</span><span class="value">Ger&#228;t f&#252;r die eigene Stimme. Standard: Windows-Standardmikrofon. Kann w&#228;hrend einer laufenden Aufnahme auch direkt im Overlay gewechselt werden (siehe Abschnitt &#8222;Overlay&#8220;).</span></div>
 <div class="row"><span class="label">Pegeltest &#246;ffnen</span><span class="value">&#214;ffnet ein kleines Testfenster, das die aktuellen Pegel von Mikrofon und Systemton live anzeigt &#8212; n&#252;tzlich um vor einem wichtigen Meeting zu pr&#252;fen, ob beide Quellen erfasst werden</span></div>
@@ -877,7 +877,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <div class="tip">&#128161; Diese Einstellung steuert den <strong>automatischen</strong> Export nach Fertigstellung. Der manuelle &#8222;&#8599; Exportieren&#8220;-Button im Meeting bleibt davon unabh&#228;ngig jederzeit verf&#252;gbar.</div>
 
 <h2>Tickets &#8212; Freshdesk &amp; Azure DevOps einrichten</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Tickets</p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Integrationen &#8594; Tickets</p>
 <p style="padding:0 12px 8px;font-size:13px;color:#444;line-height:1.6">Voraussetzung f&#252;r den &#128127;&nbsp;Ticket-Button im Meeting (siehe Abschnitt &#8222;Toolbar&#8220;). Mindestens eines der beiden Systeme muss eingerichtet sein, beide k&#246;nnen gleichzeitig aktiv sein.</p>
 <table>
   <tr><th style="width:160px">Feld</th><th>Bedeutung</th></tr>
@@ -893,13 +893,13 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <div class="tip">&#128161; Nach der Einrichtung erstellt der Ticket-Button in einem Schritt Entw&#252;rfe f&#252;r beide Systeme gleichzeitig, sofern beide konfiguriert sind &#8212; jeder Entwurf bleibt vor dem Absenden separat anpassbar.</div>
 
 <h2>Backend-Pr&#252;fhistorie</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Modelle</p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Transkription</p>
 <div class="row"><span class="label">Jetzt pr&#252;fen</span><span class="value">Erzwingt eine sofortige Neupr&#252;fung aller Transkriptions- und LLM-Backends, unabh&#228;ngig vom 10-Minuten-Cache des Auto-Modus</span></div>
 <div class="row"><span class="label">Liste der gepr&#252;ften Backends</span><span class="value">Zeigt zu jedem getesteten Backend &#10003;/&#10005;, den Fehlergrund bei Misserfolg, den Backend-Typ und markiert das aktuell bevorzugte mit &#8222;&#9733; Bevorzugt&#8220;</span></div>
 <div class="tip">&#128161; N&#252;tzlich zur Fehlersuche, wenn der Auto-Modus unerwartet ein langsameres Backend w&#228;hlt &#8212; die Liste zeigt sofort, warum ein schnelleres Backend als nicht verf&#252;gbar eingestuft wurde.</div>
 
 <h2>Teams &#8212; Action Items in Kanal posten</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Speicher &#8594; <strong>Teams &#8212; Action Items posten</strong></p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Integrationen &#8594; <strong>Teams &#8212; Action Items posten</strong></p>
 <p style="padding:0 12px 8px;font-size:13px;color:#444;line-height:1.6">Mit einem Klick werden alle Action Items eines Meetings als Adaptive Card in einen Teams-Kanal gepostet &#8212; &#252;ber einen konfigurierten <strong>Incoming Webhook</strong>.</p>
 <table>
   <tr><th style="width:180px">Schritt</th><th>Was tun</th></tr>
@@ -909,7 +909,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
   </tr>
   <tr>
     <td><strong>2 &#8212; URL eintragen</strong></td>
-    <td>JohnnyAI &#8594; Einstellungen &#8594; Speicher &#8594; Abschnitt <strong>Teams &#8212; Action Items posten</strong> &#8594; URL einf&#252;gen &#8594; Speichern</td>
+    <td>JohnnyAI &#8594; Einstellungen &#8594; Allgemein &#8594; Abschnitt <strong>Teams &#8212; Action Items posten</strong> &#8594; URL einf&#252;gen &#8594; Speichern</td>
   </tr>
   <tr>
     <td><strong>3 &#8212; Verwenden</strong></td>
@@ -1031,12 +1031,12 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
   </tr>
 </table>
 <div class="tip">&#128161; Der Token wird sicher in <code>%LocalAppData%\JohnnyAI\huggingface.key</code> gespeichert &#8212; nicht in der portablen Datendatei. Beim ersten Diarisierungslauf l&#228;dt JohnnyAI das Modell automatisch herunter (~1&nbsp;GB, einmalig).</div>
-<div class="tip">&#128161; <strong>Alternative ohne Token:</strong> Das Backend &#8222;sherpa-onnx&#8220; (Einstellungen &#8594; Sprechererkennung &#8594; Backend) l&#228;uft komplett in .NET &#252;ber ONNX Runtime &#8212; kein Python, kein HuggingFace-Konto, nur ein einmaliger In-App-Modell-Download (~32&nbsp;MB). Ein anderes Stimm-Embedding als ECAPA/resemblyzer/MFCC bedeutet aber, dass bereits gelernte Sprecher nach einem Backend-Wechsel einmalig neu zugeordnet werden m&#252;ssen.</div>
+<div class="tip">&#128161; <strong>Alternative ohne Token:</strong> Das Backend &#8222;sherpa-onnx&#8220; (Einstellungen &#8594; Sprecher &#8594; Backend) l&#228;uft komplett in .NET &#252;ber ONNX Runtime &#8212; kein Python, kein HuggingFace-Konto, nur ein einmaliger In-App-Modell-Download (~32&nbsp;MB). Ein anderes Stimm-Embedding als ECAPA/resemblyzer/MFCC bedeutet aber, dass bereits gelernte Sprecher nach einem Backend-Wechsel einmalig neu zugeordnet werden m&#252;ssen.</div>
 <div class="warn">&#9888; Ohne Token und ohne sherpa-onnx-Modelle f&#228;llt die Sprecher-Erkennung auf eine schw&#228;chere rein lokale MFCC-Methode zur&#252;ck (kein Python n&#246;tig, aber deutlich ungenauer bei mehreren Sprechern). Transkription und Zusammenfassung funktionieren in jedem Fall weiter &#8212; Sprecher werden dann als SPEAKER_00, SPEAKER_01 usw. bezeichnet.</div>
 
 <h2>Speicher &amp; System</h2>
-<div class="row"><span class="label">Meeting-Ordner</span><span class="value">Einstellungen &#8594; Speicher &#8212; Empfehlung: OneDrive-Pfad f&#252;r ger&#228;te&#252;bergreifenden Zugriff</span></div>
-<div class="row"><span class="label">Mein Name</span><span class="value">Einstellungen &#8594; Speicher &#8212; vollst&#228;ndiger Name f&#252;r Aktionspunkt-Erkennung (Pr&#228;fixabgleich)</span></div>
+<div class="row"><span class="label">Meeting-Ordner</span><span class="value">Einstellungen &#8594; Allgemein &#8212; Empfehlung: OneDrive-Pfad f&#252;r ger&#228;te&#252;bergreifenden Zugriff</span></div>
+<div class="row"><span class="label">Mein Name</span><span class="value">Einstellungen &#8594; Allgemein &#8212; vollst&#228;ndiger Name f&#252;r Aktionspunkt-Erkennung (Pr&#228;fixabgleich)</span></div>
 <div class="row"><span class="label">Audio-Aufbewahrung</span><span class="value">Standard: 60 Tage &#8212; danach wird Audio gel&#246;scht, Transkripte &amp; Zusammenfassungen bleiben erhalten</span></div>
 <div class="row"><span class="label">Windows-Autostart</span><span class="value">Einstellungen &#8594; System &#8212; &bdquo;Minimiert starten&ldquo; empfohlen, so ist Win+Shift+R immer aktiv</span></div>
 <div class="row"><span class="label">Portabler Modus</span><span class="value">Datei <code>JohnnyAI.portable</code> neben der EXE ablegen &#8212; alle Daten werden dann im Unterordner <code>data\</code> gespeichert</span></div>
@@ -1053,7 +1053,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <div class="tip">&#128161; Nach der Einrichtung erscheint &#8222;Confluence&#8220; im Export-Dropdown aktiv. Die erstellte Seite enth&#228;lt Agenda, Zusammenfassung, Entscheidungen, Action Items (als Confluence-Aufgabenliste) und offene Fragen.</div>
 
 <h2>Obsidian &#8594; Einstellungen</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Speicher &#8594; <strong>Obsidian</strong></p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Allgemein &#8594; <strong>Obsidian</strong></p>
 <div class="row"><span class="label">Vault-Name</span><span class="value">Name des Obsidian-Vaults (wie im Obsidian-Titel sichtbar) &#8212; ben&#246;tigt f&#252;r Deep-Links (<code>obsidian://open?vault=…</code>) und den Direktstart aus JohnnyAI</span></div>
 <div class="row"><span class="label">Obsidian-Pfad</span><span class="value">Absoluter Pfad zum Vault-Verzeichnis &#8212; ben&#246;tigt damit JohnnyAI Dateien direkt in die richtigen Ordner schreiben kann (<code>Meetings/</code>, <code>ToDos/</code>)</span></div>
 <div class="row"><span class="label">Obsidian automatisch &#246;ffnen</span><span class="value">Startet Obsidian beim JohnnyAI-Start automatisch &#8212; n&#252;tzlich wenn Vault und Meeting-&#220;bersicht immer nebeneinander sichtbar sein sollen</span></div>
@@ -1061,7 +1061,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <div class="tip">&#128161; Vault-Name und Vault-Pfad m&#252;ssen &#252;bereinstimmen. Nach einer Vault-Umbenennung in Obsidian beide Felder aktualisieren &#8212; sonst schlagen Deep-Links und der automatische Export fehl.</div>
 
 <h2>Darstellung &#8594; Dunkelmodus &amp; Erinnerungen</h2>
-<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Darstellung</p>
+<p style="padding:4px 12px 8px;color:#333">Einstellungen &#8594; Allgemein &#8594; Darstellung</p>
 <div class="row"><span class="label">Design: Hell</span><span class="value">Helles Farbschema &#8212; Standard</span></div>
 <div class="row"><span class="label">Design: Dunkel</span><span class="value">Dunkles Farbschema &#8212; schonend f&#252;r die Augen bei wenig Umgebungslicht. Die Vorschau wird sofort angewendet.</span></div>
 <div class="row"><span class="label">Erinnerung an offene Action Items</span><span class="value">Zeigt beim JohnnyAI-Start eine Windows-Benachrichtigung, wenn aus den letzten 30 Tagen noch offene Aktionspunkte vorhanden sind &#8212; einmal pro Tag. Aktivieren: H&#228;kchen setzen &#8594; Speichern.</span></div>
@@ -1089,7 +1089,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
   <tr>
     <td><strong>Installer (.exe)</strong> <span class="badge">Empfohlen</span></td>
     <td>Neuer Rechner, kein vorheriges JohnnyAI</td>
-    <td><code>JohnnyAI-Setup-v3.0.1.exe</code> starten, dem Assistenten folgen. .NET&#8202;8 Desktop Runtime wird automatisch gepr&#252;ft.</td>
+    <td><code>JohnnyAI-Setup-v3.0.2.exe</code> starten, dem Assistenten folgen. .NET&#8202;8 Desktop Runtime wird automatisch gepr&#252;ft.</td>
   </tr>
   <tr>
     <td><strong>Portabel (ZIP)</strong></td>
@@ -1133,7 +1133,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <p style="padding:4px 12px 8px;font-size:13px;color:#444;line-height:1.6">Beim allerersten Start &#246;ffnet sich automatisch der <strong>Erststart-Assistent</strong> mit zwei Schritten:</p>
 <div class="row"><span class="label">Schritt&#8202;1 &mdash; Whisper-Modell</span><span class="value">Transkriptions-Modell w&#228;hlen: <strong>Large Turbo</strong> (h&#246;chste Qualit&#228;t, 632&#8202;MB), <strong>Small</strong> (ausgewogen, 465&#8202;MB) oder <strong>Base</strong> (schnell, 145&#8202;MB). Das Modell wird beim ersten Meeting automatisch heruntergeladen.</span></div>
 <div class="row" style="margin-top:4px"><span class="label">Schritt&#8202;2 &mdash; LLM-Einrichtung</span><span class="value">Entweder <strong>Ollama</strong> (lokal, kostenlos) oder <strong>Groq</strong> (Cloud, kostenlos, schnell) einrichten &mdash; oder den Assistenten &#252;berspringen und sp&#228;ter in Einstellungen konfigurieren.</span></div>
-<div class="tip">&#128161; Der Assistent erscheint nur beim ersten Start. Er kann jederzeit &#252;bersprungen werden &mdash; alle Einstellungen sind danach unter Einstellungen &#8594; Modelle erreichbar.</div>
+<div class="tip">&#128161; Der Assistent erscheint nur beim ersten Start. Er kann jederzeit &#252;bersprungen werden &mdash; alle Einstellungen sind danach unter Einstellungen &#8594; Transkription erreichbar.</div>
 <div class="row" style="margin-top:8px"><span class="label">1. JohnnyAI.exe starten</span><span class="value">Nach dem Assistenten &#246;ffnet sich automatisch der Einrichtungs-Dialog mit Status aller Komponenten. Jederzeit erneut: Tray-Symbol &rarr; <strong>Abh&#228;ngigkeiten pr&#252;fen&nbsp;&#8230;</strong></span></div>
 <div class="row" style="margin-top:4px"><span class="label">2. Meeting-Ordner setzen</span><span class="value">Einstellungen &rarr; Speicher &rarr; <strong>Meeting-Ordner</strong>. Empfehlung: OneDrive-Pfad &mdash; Meetings dann auf mehreren Rechnern sichtbar.</span></div>
 <div class="row" style="margin-top:4px"><span class="label">3. Mein Name eintragen</span><span class="value">Einstellungen &rarr; Speicher &rarr; <strong>Mein Name</strong>. Wird f&#252;r die Aktionspunkt-Erkennung verwendet.</span></div>
@@ -1177,12 +1177,11 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 <!-- NEUERUNGEN -->
 <div id="tab-neuerungen" class="tab-content">
 
-<h2>v3.0.1 — Build 20261221</h2>
+<h2>v3.0.2 — Build 20261221</h2>
 <table>
   <tr><th style="width:220px">Bereich</th><th>Was ist neu</th></tr>
-  <tr><td><strong>Programm-Update in den Einstellungen</strong></td><td>Neuer Reiter „Programm-Update“ unter Einstellungen: zeigt die installierte Version, „Jetzt nach Updates suchen“ vergleicht sie mit der neuesten Version auf GitHub (bei einer neuen Version mit Neuerungen und „Herunterladen“) und ein Schalter steuert die automatische Prüfung beim Start (einmal pro Woche).</td></tr>
-  <tr><td><strong>Ersteinrichtung passt auf den Bildschirm</strong></td><td>Das Fenster ist nie höher oder breiter als der nutzbare Bildschirm (Liste scrollt, Kopf und Knöpfe bleiben stehen), lässt sich in der Größe ändern und wird bei Bedarf zurück auf den Bildschirm geschoben.</td></tr>
-  <tr><td><strong>Ersteinrichtung: „Aktualisieren“</strong></td><td>Der Knopf „Erneut prüfen“ heißt jetzt „Aktualisieren“, liest den PATH neu ein (frisch installiertes Python oder Ollama wird ohne Neustart von JohnnyAI gefunden) und wartet auf die neue Python-Prüfung, statt veraltete Ergebnisse zu zeigen.</td></tr>
+  <tr><td><strong>Einstellungen neu geordnet</strong></td><td>Die Reiter sind nach Themen sortiert: Allgemein (Ordner, Name, System, Datenschutz, Design), Aufnahme (Audiogeräte, automatisch aufnehmen, Mindestlänge, „Wer spricht gerade?“), Transkription (Backends, Sprache, Vorverarbeitung, Fehlerbehandlung), Sprecher (Sprechererkennung, Schwelle, HuggingFace-Token), Zusammenfassung (Anbieter, Cloud-Freigaben, Token-Auswertung), Kalender und Integrationen (Obsidian, Teams, Confluence, Freshdesk, Azure DevOps). Die Reiter „Speicher“, „Modelle“, „Darstellung“ und „Tickets“ entfallen; die Hilfetexte nennen die neuen Orte.</td></tr>
+  <tr><td><strong>HuggingFace-Token am richtigen Ort</strong></td><td>Das Feld stand bisher unauffindbar im Reiter „Kalender“, obwohl der Setup-Check auf die Sprechererkennung verwies. Es steht jetzt im Reiter „Sprecher“.</td></tr>
 </table>
 
 <details style="margin:16px 0 8px;border:1px solid #e0e0e0;border-radius:6px;overflow:hidden">
@@ -1199,7 +1198,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
     <tr><td><strong>Aussetzer bei der Systemton-Aufnahme verschoben Mikrofon- und Gegenseite-Spur gegeneinander</strong></td><td>Brach die Aufnahme der Gegenseite kurz ab (z.&nbsp;B. Headset-Verbindung kurz weg) und JohnnyAI verband automatisch neu, fehlte f&#252;r die Aussetzerdauer bisher jede Stille-Kompensation &#8212; die Mikrofonspur lief unterdessen durchgehend weiter. Dadurch verschoben sich beide Spuren zunehmend gegeneinander: Stimmen &#252;berlagerten sich an falschen Stellen, und die Sprechererkennung konnte durch den h&#246;rbaren Bruch an der Wiederverbindungsstelle eine einzelne Gegenperson f&#228;lschlich als mehrere Sprecher einstufen. Ein Aussetzer wird jetzt beim Wiederverbinden durch die exakt fehlende Stille-Dauer ausgeglichen, damit beide Spuren synchron bleiben.</td></tr>
     <tr><td><strong>Anrufer-Titel nannte f&#228;lschlich den eigenen Namen statt der Gegenperson</strong></td><td>Bei einem Telefonat mit getrennten Audiospuren (Dual-Channel) wird der eigene Mikrofon-Sprecher im Transkript automatisch mit dem hinterlegten eigenen Namen beschriftet &#8212; die KI wusste davon aber nichts und konnte diesen Namen f&#228;lschlich als &#8222;Gespr&#228;chspartner&#8220; f&#252;r Titel und Zusammenfassung &#252;bernehmen (z.&nbsp;B. &#8222;Anruf mit Max Mustermann&#8220;, obwohl Max selbst aufgenommen hat). Die KI bekommt jetzt explizit mitgeteilt, dass dieser Name die aufnehmende Person ist und nie als externer Kontakt gelten darf.</td></tr>
     <tr><td><strong>Bekannte Stimmen werden jetzt auch bei Telefonaten erkannt</strong></td><td>Die Stimmerkennung anhand bereits bekannter Sprecherprofile lief bisher ausschlie&#223;lich bei normalen Meeting-Aufnahmen &#8212; bei Telefonaten mit getrennten Audiospuren wurde die Gegenseite immer nur pauschal als &#8222;Remote&#8220; bzw. &#8222;Remote 1/2/&#8230;&#8220; bezeichnet, selbst wenn die Person aus fr&#252;heren Aufnahmen l&#228;ngst bekannt war. Der Abgleich mit den gespeicherten Stimmprofilen l&#228;uft jetzt auch bei Telefonaten &#8212; erkennt JohnnyAI die Stimme wieder, erscheint direkt der echte Name statt &#8222;Remote&#8220;. Rein lokale Verarbeitung, keine Cloud-Anfrage.</td></tr>
-    <tr><td><strong>Bevorzugtes Headset einstellbar, Standardwert korrigiert</strong></td><td>Der fest im Code hinterlegte Name des bevorzugten Headsets f&#252;r Mikrofon- und Systemton-Aufnahme war auf ein falsches Modell eingestellt (Verwechslung der Modellnummer) &#8212; dadurch griff die Bevorzugung nie, und JohnnyAI nahm statt des Headset-Mikrofons z.&nbsp;B. das eingebaute Laptop-Mikrofon, was Umgebungsger&#228;usche oder &#252;bersprechenden Ton aufnehmen und f&#228;lschlich der eigenen Person zuordnen konnte. Der Standardwert wurde korrigiert (matcht jetzt jede Modellvariante) und ist unter Einstellungen &#8594; Speicher jetzt auch selbst editierbar.</td></tr>
+    <tr><td><strong>Bevorzugtes Headset einstellbar, Standardwert korrigiert</strong></td><td>Der fest im Code hinterlegte Name des bevorzugten Headsets f&#252;r Mikrofon- und Systemton-Aufnahme war auf ein falsches Modell eingestellt (Verwechslung der Modellnummer) &#8212; dadurch griff die Bevorzugung nie, und JohnnyAI nahm statt des Headset-Mikrofons z.&nbsp;B. das eingebaute Laptop-Mikrofon, was Umgebungsger&#228;usche oder &#252;bersprechenden Ton aufnehmen und f&#228;lschlich der eigenen Person zuordnen konnte. Der Standardwert wurde korrigiert (matcht jetzt jede Modellvariante) und ist unter Einstellungen &#8594; Allgemein jetzt auch selbst editierbar.</td></tr>
   </table>
 </details>
 
@@ -1207,7 +1206,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
   <summary style="padding:10px 14px;background:#f5f5f5;cursor:pointer;font-weight:600;font-size:13px">v2.0.0 &#8212; Build 20260917</summary>
   <table style="margin:0;border-radius:0">
     <tr><th style="width:220px">Bereich</th><th>Was ist neu</th></tr>
-    <tr><td><strong>Sprechererkennung ohne Python</strong></td><td>Neues Diarisierungs-Backend &#8222;sherpa-onnx&#8220; &#8212; l&#228;uft komplett in .NET &#252;ber ONNX Runtime, ben&#246;tigt keine Python-Installation und kein HuggingFace-Konto mehr. Einmaliger Modell-Download (~32&nbsp;MB statt ~1&nbsp;GB) direkt &#252;ber einen Button in den Einstellungen. Optional w&#228;hlbar unter Einstellungen &#8594; Sprechererkennung &#8594; Backend, das bisherige Python-Backend bleibt Standard.</td></tr>
+    <tr><td><strong>Sprechererkennung ohne Python</strong></td><td>Neues Diarisierungs-Backend &#8222;sherpa-onnx&#8220; &#8212; l&#228;uft komplett in .NET &#252;ber ONNX Runtime, ben&#246;tigt keine Python-Installation und kein HuggingFace-Konto mehr. Einmaliger Modell-Download (~32&nbsp;MB statt ~1&nbsp;GB) direkt &#252;ber einen Button in den Einstellungen. Optional w&#228;hlbar unter Einstellungen &#8594; Sprecher &#8594; Backend, das bisherige Python-Backend bleibt Standard.</td></tr>
     <tr><td><strong>Echte FLAC-Kompression</strong></td><td>Aufnahmen werden jetzt tats&#228;chlich zu FLAC komprimiert (bisher nur unkomprimiert umbenannt) &#8212; im Schnitt ca. 75&nbsp;% weniger Speicherplatz pro Meeting. Kein Qualit&#228;tsverlust (FLAC ist verlustfrei).</td></tr>
     <tr><td><strong>Ollama-Modell-Dropdown</strong></td><td>Das Modellfeld f&#252;r lokale Zusammenfassungen (Ollama) zeigt jetzt automatisch alle installierten Modelle zur Auswahl, inkl. Aktualisieren-Button &#8212; Modellnamen m&#252;ssen nicht mehr auswendig eingetippt werden.</td></tr>
     <tr><td><strong>Kalender-Termin nachtr&#228;glich zuordnen</strong></td><td>Neues &#128197;-Symbol neben dem Meeting-Titel: falls die automatische Kalendererkennung beim Aufnahmestart fehlschl&#228;gt oder mehrdeutig ist, l&#228;sst sich der passende Termin jetzt nachtr&#228;glich manuell zuordnen (oder eine falsche Zuordnung entfernen).</td></tr>
@@ -1216,7 +1215,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
     <tr><td><strong>Setup-Pr&#252;fung: &#8222;Erneut pr&#252;fen&#8220; repariert</strong></td><td>Der Button im Ersteinrichtungs-Dialog zeigte bisher nur den letzten (bis zu 24&nbsp;h alten) Cache-Stand erneut an, statt wirklich neu zu pr&#252;fen &#8212; nach einer frischen Installation blieb eine Komponente f&#228;lschlich als &#8222;fehlt&#8220; markiert. Ein Klick l&#246;st jetzt eine echte Neupr&#252;fung aus.</td></tr>
     <tr><td><strong>Ollama-Erkennung robuster</strong></td><td>Der Erreichbarkeits-Check hatte nur 2 Sekunden Zeit und meldete Ollama unter Systemlast f&#228;lschlich als nicht erreichbar &#8212; Timeout auf 5 Sekunden erh&#246;ht.</td></tr>
     <tr><td><strong>Diarisierungs-Modell sichtbar</strong></td><td>Die Fu&#223;zeile der Zusammenfassung zeigt jetzt auch an, welches Sprechererkennungs-Modell tats&#228;chlich gelaufen ist (z.&nbsp;B. &#8222;sherpa-onnx (ResNet34_LM)&#8220; oder &#8222;ECAPA-TDNN (SpeechBrain)&#8220;) &#8212; bisher war nur das Zusammenfassungs- und Transkriptions-Modell sichtbar.</td></tr>
-    <tr><td><strong>Echo-Unterdr&#252;ckung f&#252;r Mikrofon (experimentell)</strong></td><td>Neue Option in Einstellungen &#8594; Speicher: aktiviert Windows' eigene Kommunikations-Audioverarbeitung f&#252;r die Mikrofonaufnahme &#8212; dieselbe, die z.&nbsp;B. Teams nutzt. Kann Echo und Hintergrundger&#228;usche reduzieren, abh&#228;ngig vom Mikrofon-Treiber; f&#228;llt bei Problemen automatisch auf die normale Aufnahme zur&#252;ck, sodass eine Aufnahme nie blockiert wird.</td></tr>
+    <tr><td><strong>Echo-Unterdr&#252;ckung f&#252;r Mikrofon (experimentell)</strong></td><td>Neue Option in Einstellungen &#8594; Allgemein: aktiviert Windows' eigene Kommunikations-Audioverarbeitung f&#252;r die Mikrofonaufnahme &#8212; dieselbe, die z.&nbsp;B. Teams nutzt. Kann Echo und Hintergrundger&#228;usche reduzieren, abh&#228;ngig vom Mikrofon-Treiber; f&#228;llt bei Problemen automatisch auf die normale Aufnahme zur&#252;ck, sodass eine Aufnahme nie blockiert wird.</td></tr>
     <tr><td><strong>Offline-Modus deaktiviert Cloud-Optionen</strong></td><td>Ist &#8222;Offline-Modus &#8212; keine Cloud-Verbindungen&#8220; aktiv, werden die Cloud-Anbieter bei Transkription und Zusammenfassung (OpenAI, Groq, Mistral) jetzt ausgegraut statt nur still im Hintergrund umgeleitet zu werden &#8212; eine vorher ausgew&#228;hlte Cloud-Option wird automatisch auf die lokale Variante umgestellt, damit Anzeige und tats&#228;chliches Verhalten &#252;bereinstimmen.</td></tr>
     <tr><td><strong>Neuer Tab &#8222;Tags&#8220;</strong></td><td>Einstellungen &#8594; Tags verwaltet jetzt ein festes Tag-Vokabular (Name, Gruppe, E-Mail-Domains, &#8222;Wann anwenden&#8220;). Ein Tag mit hinterlegten Domains wird automatisch anhand der Teilnehmer-E-Mails vergeben; ist zus&#228;tzlich &#8222;Wann anwenden&#8220; ausgef&#252;llt, darf auch die KI diesen Tag inhaltlich vergeben &#8212; erfinden kann sie aber nie einen neuen.</td></tr>
     <tr><td><strong>Tag-Vorschl&#228;ge &amp; &#8222;Automatisch zur&#252;cksetzen&#8220;</strong></td><td>Das &#8222;+ Tag&#8220;-Vorschlagsfeld in der Meeting-Liste schl&#228;gt jetzt Tags aus dem Vokabular vor (nach H&#228;ufigkeit sortiert) statt irgendein zuvor getipptes Wort &#8212; ein neu eingetippter Tag landet automatisch im Vokabular. Wurden die Tags eines Meetings von Hand ge&#228;ndert, erscheint zus&#228;tzlich &#8222;&#8630; Automatisch&#8220;, um sie wieder aus Meeting-Typ, Teilnehmer-Domain und KI neu ableiten zu lassen. Bereits bestehende Freitext-Tags werden beim Start einmalig ins Vokabular &#252;bernommen.</td></tr>
@@ -1226,7 +1225,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
     <tr><td><strong>Wartende Meetings &#252;berleben jetzt einen Neustart</strong></td><td>Meetings, die beim Beenden von JohnnyAI noch auf ihre Verarbeitung warteten (Status &#8222;Wartet in der Pipeline&#8230;&#8220;), blieben nach einem Neustart dauerhaft in diesem Zustand h&#228;ngen &#8212; die automatische Wiederaufnahme nach einem Absturz oder Neustart kannte diesen Fall bisher nicht. Ein Neustart holt solche Meetings jetzt automatisch wieder in die Verarbeitung.</td></tr>
     <tr><td><strong>Sprechererkennung in den Tab &#8222;Modelle&#8220; verschoben</strong></td><td>Die Sektion &#8222;Sprechererkennung (Diarisierung)&#8220; lag bisher mitten im Tab &#8222;Kalender&#8220; &#8212; dort thematisch nur lose zugeh&#246;rig. Sie befindet sich jetzt im Tab &#8222;Modelle&#8220;, direkt bei der Transkriptions- und LLM-Backend-Wahl. Reine Umsortierung, keine Funktions&#228;nderung.</td></tr>
     <tr><td><strong>API-Schl&#252;ssel jetzt verschl&#252;sselt gespeichert</strong></td><td>Gespeicherte API-Keys (OpenAI, Groq, Mistral, NVIDIA, HuggingFace, u.&nbsp;a.) lagen bisher als Klartext-Dateien in <code>%LOCALAPPDATA%\JohnnyAI\</code>. Sie werden jetzt mit Windows' eigenem Datenschutz-Mechanismus (DPAPI) verschl&#252;sselt abgelegt &#8212; nur unter dem eigenen Windows-Benutzerkonto lesbar. Bereits vorhandene Schl&#252;ssel werden automatisch beim n&#228;chsten Speichern verschl&#252;sselt, ein manueller Schritt ist nicht n&#246;tig.</td></tr>
-    <tr><td><strong>Claude als neuer LLM-Anbieter</strong></td><td>Einstellungen &#8594; Modelle &#8594; Zusammenfassung (LLM) bietet jetzt zus&#228;tzlich &#8222;Claude (Cloud)&#8220; neben Ollama, Groq, Mistral und OpenAI &#8212; inkl. API-Key-Feld, w&#228;hlbarem Modell und optionaler Workspace-ID. Claude reiht sich auch in die automatische Fallback-Kette (Modus &#8222;Auto&#8220;) ein.</td></tr>
+    <tr><td><strong>Claude als neuer LLM-Anbieter</strong></td><td>Einstellungen &#8594; Zusammenfassung (LLM) bietet jetzt zus&#228;tzlich &#8222;Claude (Cloud)&#8220; neben Ollama, Groq, Mistral und OpenAI &#8212; inkl. API-Key-Feld, w&#228;hlbarem Modell und optionaler Workspace-ID. Claude reiht sich auch in die automatische Fallback-Kette (Modus &#8222;Auto&#8220;) ein.</td></tr>
     <tr><td><strong>Automatische Meeting-Typ-Erkennung</strong></td><td>Einstellungen &#8594; Prompt: Jede Prompt-Vorlage kann jetzt eine Beschreibung &#8222;Wann automatisch anwenden?&#8220; erhalten. Ist mindestens eine Vorlage so beschrieben, schl&#228;gt die KI vor jeder Zusammenfassung automatisch die passendste Vorlage vor &#8212; ein manuell gew&#228;hlter Meeting-Typ hat aber immer Vorrang und wird nie &#252;berschrieben. Das Ergebnis erscheint im Meeting als &#8222;&#129302; KI-erkannt: &#8230;&#8220; neben dem Meeting-Typ-Feld. Ohne Beschreibung bei keiner Vorlage &#228;ndert sich nichts.</td></tr>
     <tr><td><strong>Wochen-/Monatsbericht</strong></td><td>Neuer Button &#128197; oben in der Werkzeugleiste: fasst alle Meetings einer Woche oder eines Monats zu einem konsolidierten Bericht zusammen (gruppiert nach Themen, nicht nach einzelnem Meeting) &#8212; inkl. Beschl&#252;ssen und offenen Fragen &#252;ber den gesamten Zeitraum. Der Bericht wird direkt angezeigt und kann zus&#228;tzlich als Markdown in den Obsidian-Vault exportiert werden (Ordner &#8222;Wochenbericht&#8220;/&#8222;Monatsbericht&#8220;, neben &#8222;Meetings&#8220;).</td></tr>
     <tr><td><strong>Outlook-COM-Einstellung zuverl&#228;ssiger gespeichert</strong></td><td>Die Einstellung &#8222;Outlook COM-Integration aktivieren&#8220; wurde auf manchen Rechnern beim Speichern nicht dauerhaft &#252;bernommen (die Ursache lag au&#223;erhalb von JohnnyAI, vermutlich eine Sicherheits-Software, die die Einstellungsdatei zur&#252;cksetzte). Diese eine Einstellung wird jetzt zus&#228;tzlich in der Windows-Registrierung gespeichert, davon unabh&#228;ngig.</td></tr>
@@ -1275,7 +1274,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
     <tr><td><strong>Tray-Icon Statusanzeige</strong></td><td>&#128308; Aufnahme &#183; &#128993; Verarbeitung &#183; &#128309; Zusammenfassung &#183; &#128994; Fertig</td></tr>
     <tr><td><strong>Meeting-Metadaten in der Liste</strong></td><td>Dauer, Dateiformat und Dateigr&#246;&#223;e mit Punkt-Trennzeichen (z.&#8239;B. <code>&#183; 42&nbsp;min &#183; .flac &#183; 187&nbsp;MB</code>)</td></tr>
     <tr><td><strong>Todos: Link zur Quelle</strong></td><td>Jeder Meeting-Abschnitt in <code>todos-all.md</code> enth&#228;lt einen Obsidian-Wikilink direkt zur Meeting-Notiz</td></tr>
-    <tr><td><strong>Todos-Dateiname konfigurierbar</strong></td><td>Einstellungen &#8594; Obsidian: Name der generierten Todos-Datei frei w&#228;hlbar (Standard: <code>todos-all</code>)</td></tr>
+    <tr><td><strong>Todos-Dateiname konfigurierbar</strong></td><td>Einstellungen &#8594; Integrationen &#8594; Obsidian: Name der generierten Todos-Datei frei w&#228;hlbar (Standard: <code>todos-all</code>)</td></tr>
     <tr><td><strong>Strukturierte Action Items</strong></td><td>LLM extrahiert Kontext (1&#8211;2 S&#228;tze) und Aufgabe getrennt; in <code>todos-all.md</code> als <em>Kontext</em> &#8212; Aufgabe dargestellt</td></tr>
     <tr><td><strong>Ollama als letzter Ausweg</strong></td><td>Sind alle Cloud-Anbieter nicht erreichbar, versucht JohnnyAI automatisch Ollama statt abzubrechen</td></tr>
     <tr><td><strong>Korrekte Timeout-Meldungen</strong></td><td>Jeder LLM-Anbieter zeigt die tats&#228;chliche Wartezeit an (Groq 1&nbsp;Min., Mistral/OpenAI 2&nbsp;Min.)</td></tr>
@@ -1344,7 +1343,7 @@ td{padding:4px 8px;border-bottom:1px solid #f0f0f0;word-break:normal;overflow-wr
 
 </div>
 
-<div class="footer">JohnnyAI v3.0.1 &middot; Diese Datei wird beim Start automatisch aktualisiert.</div>
+<div class="footer">JohnnyAI v3.0.2 &middot; Diese Datei wird beim Start automatisch aktualisiert.</div>
 
 <script>
 function switchTab(id,el) {

@@ -1,5 +1,5 @@
 {
-  "Version": "3.0.1",
-  "DownloadUrl": "https://github.com/HiSchuminator/JohnnyAI/releases/download/3.0.1/JohnnyAI-3.0.1-build.20261221-portable.zip",
-  "ReleaseNotes": "Neuer Reiter „Programm-Update“ unter Einstellungen: zeigt die installierte Version, „Jetzt nach Updates suchen“ vergleicht mit der neuesten Version auf GitHub (bei einer neuen Version mit Neuerungen und „Herunterladen“), ein Schalter steuert die automatische Prüfung beim Start. Die Ersteinrichtung passt immer auf den Bildschirm (Liste scrollt, Größe änderbar) und „Aktualisieren“ prüft alle Komponenten erneut, ohne das Fenster zu schließen oder JohnnyAI neu zu starten. Die Android-App bleibt bei Version 2.2.18."
+    "Version":  "3.0.2",
+    "DownloadUrl":  "https://github.com/HiSchuminator/JohnnyAI/releases/download/3.0.2/JohnnyAI-3.0.2-build.20261221-portable.zip",
+    "ReleaseNotes":  "Die Einstellungen sind nach Themen neu geordnet: Allgemein, Aufnahme, Transkription, Sprecher, Zusammenfassung, Kalender und Integrationen. Das HuggingFace-Token steht jetzt im Reiter Sprecher. Die Android-App bleibt bei Version 2.2.18."
 }
